@@ -31,7 +31,7 @@ function toast(msg){const e=h('div','t',msg);$('#toast').append(e);setTimeout(()
 // bottom sheet / dialog
 function sheet(title,body,cls=''){
   const close=()=>{wrap.remove()};
-  const wrap=h('div',{class:'veil '+cls,onclick:e=>{if(e.target===wrap)close()}},
+  const wrap=h('div',{class:'veil '+cls,onpointerdown:e=>{if(e.target===wrap)close()}},
     h('div','sheet',h('div','sheet-head',h('b',null,title),h('button',{class:'icon',onclick:close,'aria-label':t('a.close')},icon('close'))),h('div','sheet-body',body)));
   $('#layer').append(wrap);wrap.close=close;return wrap;
 }
