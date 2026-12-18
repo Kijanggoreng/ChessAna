@@ -1,0 +1,13 @@
+chessana
+tests/fakefish
+data/db/
+data/cache/
+data/saved.json
+data/saved.lock
+*.pgn
+*.zst
+*.log
+.env
+node_modules/
+data/jobs/
+!tests/sample.pgn

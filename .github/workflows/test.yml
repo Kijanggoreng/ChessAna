@@ -1,0 +1,12 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make test
+      - run: php -l public/api.php && php -l public/index.php && php -l config.php
+      - run: for f in public/js/*.js; do node --check "$f"; done

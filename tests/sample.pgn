@@ -1,0 +1,2600 @@
+[Event "Rated Blitz game"]
+[White "p0"]
+[Black "q0"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "0"]
+[WhiteElo "1566"]
+[BlackElo "2192"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 d6 Kc3 b6 Na3 Qd7 f3 Qa4 b3 Be6 Be3 Ra7 Bh6 Bc4 Bc1 a5 h3 Qc6 Nb1 g5 Bd2 Nh6 e3 Ba6+ Kb2 Qc3+ Bxc3 Ng4 Qc1 e5 a3 Kd8 h4 
+
+[Event "Rated Blitz game"]
+[White "p1"]
+[Black "q1"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "1"]
+[WhiteElo "2259"]
+[BlackElo "1289"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 b6 e3 d6 a3 d5 Ba6 g5 Kf1 c5 Nf3 Bh3 Ng1 f5 e4 Bg7 Qf3 d4 e5 Qd5 Qf4 Kf8 Bd3 c4 Nc3 Qd7 e6 gxf4 Rb1 Qa4 Na2 Ke8 bxa4 Na6 Nxh3 
+
+[Event "Rated Blitz game"]
+[White "p2"]
+[Black "q2"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "2"]
+[WhiteElo "1835"]
+[BlackElo "1740"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 a6 c3 d6 e3 b6 b3 h6 Be2 Nf6 Nh3 g6 c4 d5 c5 Rg8 Bb2 Ra7 cxb6 Bg7 f3 Bh8 Bxa6 Bg4 Bc1 Bd7 Bb2 Rg7 Bd3 h5 Bf1 Ra5 e4 Qc8 d4 Nc6 Qe2 Nxe4 Kd1 Qb8 Ng5 Kd8 Ke1 Nf2 h3 h4 Ra2 Nb4 a4 Nd1 Qe5 Bc8 bxc7+ Ke8 Ne4 Qb5 Be2 Qxe2+ Kxe2 Ra7 Ba1 
+
+[Event "Rated Blitz game"]
+[White "p3"]
+[Black "q3"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "3"]
+[WhiteElo "1537"]
+[BlackElo "1266"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 a6 e3 d6 a3 Kd7 Bxa6 h5 Qf3 b5 Qf6 Nxa6 Ke2 c6 a4 b4 Ra3 Qb6 Ra2 Qb8 Qg5 Qb5+ Ke1 f6 a5 Qc5 Nf3 Ke8 b3 Qd5 h4 Be6 e4 Bf7 Ba3 bxa3 Qf5 Qd4 Qh3 Qxd2+ Rxd2 a2 Ng1 a1=R Ke2 Ra4 Qd3 c5 Ke3 Bd5 Qf1 Bxb3 Rb2 Ra2 Rh3 Ba4 Qd3 f5 
+
+[Event "Rated Blitz game"]
+[White "p4"]
+[Black "q4"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "4"]
+[WhiteElo "2093"]
+[BlackElo "1483"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 b3 d6 d3 Kd7 f4 Qb6 Bb2 c5 e4 Ke6 Bf6 Nxf6 g4 Nxe4 Nc3 Nd7 Qd2 Rb8 Qe2 Nf6 Qf2 Ra8 Qe3 a6 Ra2 Qc7 h4 Ra7 d4 d5 Qc1 Ng3 Bxa6 
+
+[Event "Rated Blitz game"]
+[White "p5"]
+[Black "q5"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "5"]
+[WhiteElo "1744"]
+[BlackElo "1624"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 c6 Kc3 d6 a4 h6 Na3 Na6 d4 Bf5 Qd2 Nf6 b3 Bg6 e4 Rg8 Nc4 d5 Bb2 Kd7 h4 Bxe4 Nf3 e5 Ne1 Nc7 Rb1 Qb8 Rd1 Bf3 Rb1 Ne4+ Kd3 Bg4 Qc1 Rh8 Ne3 
+
+[Event "Rated Blitz game"]
+[White "p6"]
+[Black "q6"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "6"]
+[WhiteElo "1921"]
+[BlackElo "1719"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 d6 b3 Kd7 a3 d5 Ra2 f6 f3 d4 Bb2 a5 g3 Nc6 e4 dxe3 f4 Qe8 c4 Ra7 Bd4 f5 Bc3 Qg6 c5 Qxg3+ Ke2 b6 Nf3 Nb4 Rb2 Kc6 Bh3 Qxh3 Nh4 Na6 Bd4 b5 Re1 Ra8 Rh1 Qxh2+ Rxh2 
+
+[Event "Rated Blitz game"]
+[White "p7"]
+[Black "q7"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "7"]
+[WhiteElo "1609"]
+[BlackElo "2394"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 c6 a3 b6 e3 c5 d4 f5 Qb3 f4 a4 fxe3 h4 Na6 Bd2 Nb4 g4 Nf6 Qd5 Rg8 Ne2 Nc2+ Kd1 a5 Na3 h6 Qc6 cxd4 Nxc2 Ba6 Qb5 h5 f3 Bb7 Nf4 g6 b4 Bc8 Rb1 Ra7 Ne6 Nh7 Nxd8 Ba6 c4 Bg7 Bg2 Nf6 bxa5 Rh8 Be1 Nxg4 Ne6 Bf8 Qc6 g5 Nxg5 e6 Rb3 Ra8 Nxe6 Rg8 axb6 Kf7 
+
+[Event "Rated Blitz game"]
+[White "p8"]
+[Black "q8"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "8"]
+[WhiteElo "1356"]
+[BlackElo "2025"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 a3 a6 e3 d6 d4 Bf5 Kd2 Qd7 Qg4 b5 Ke1 g5 Ra2 Bc2 d5 Be4 Qh3 Nh6 Nd2 Qf5 Ndf3 Qxd5 Qxh6 e6 b3 Nd7 Bd3 Rb8 Qg7 Bxf3 gxf3 c5 Kd1 Qxb3+ Ke1 Ne5 Bg6 Rb7 Kf1 Qxc3 Rb2 Rb8 Rxb5 Rd8 Bd2 g4 Qh6 Qa1+ Ke2 Qf1+ Kxf1 Rc8 Qxh7 Nc6 Qh3 Rh5 a4 Ra8 Ke1 Rf5 Ke2 axb5 
+
+[Event "Rated Blitz game"]
+[White "p9"]
+[Black "q9"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "9"]
+[WhiteElo "2249"]
+[BlackElo "1773"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 b6 c3 a6 a3 b5 h3 d6 Bb2 f6 f3 g5 Qc2 d5 Kf2 Nc6 Ke1 Ne5 d3 h6 Rh2 Qd6 Qd2 Bd7 g4 Rb8 Rg2 Nf7 Qe3 Bg7 Qe5 Be6 Qxf6 Qb6 Rg3 d4 Qxg7 Rc8 Kd1 Qb7 c4 Qa8 Nd2 Qb7 Ke1 Nd8 Qxe7+ Nxe7 Bc3 Kf8 Kf2 Bg8 Rb1 a5 Ne4 c6 Nc5 Qa7 Bb4 Ra8 Be1 Nc8 Na6 Qc7 Ra1 Nb7 Bd2 h5 Nc5 
+
+[Event "Rated Blitz game"]
+[White "p10"]
+[Black "q10"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "10"]
+[WhiteElo "1831"]
+[BlackElo "2386"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 b3 c5 c3 c4 Bb2 Qc7 e4 Qc5 a4 b6 d4 Qxd4 Ra3 Qd3 Qd2 Qxc3 Bd3 g6 Ke2 Nc6 Qc2 Rb8 b4 Nh6 Ke3 Nxb4 Bxc3 g5 Kf3 e6 Bxh8 Bb7 Be2 Ke7 Qc1 Ng8 Bd3 Kd8 Qe1 Ba8 Nc3 Be7 a5 Bxe4+ Ke2 Na6 
+
+[Event "Rated Blitz game"]
+[White "p11"]
+[Black "q11"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "11"]
+[WhiteElo "2051"]
+[BlackElo "1916"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 a6 a3 c6 b3 b6 Nd2 e5 e3 Bxa3 Qe2 Qc7 b4 g6 g4 Nf6 g5 Ke7 Nb1 Ra7 Nxa3 Ne8 Nc4 Ra8 c3 Bb7 Ra2 f5 Bh3 d5 b5 Qd6 Na3 Kf8 Rc2 Qc5 Bd2 e4 Qf3 h5 Qe2 Nc7 dxe4 Ra7 Bg4 Qxa3 Kf1 a5 Nf3 d4 Nxd4 Qxc3 Qf3 Ra6 Rc1 Ra7 bxc6 Kg7 Bxf5 Qxc1+ Kg2 Re8 
+
+[Event "Rated Blitz game"]
+[White "p12"]
+[Black "q12"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "12"]
+[WhiteElo "1700"]
+[BlackElo "2061"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 b6 c3 a6 a3 a5 Bd2 g5 Ra2 d5 f3 a4 h3 Bd7 g3 b5 b3 c6 Qc2 Qb6 c4 Bc8 Ra1 dxc4 bxc4 Ra5 Rh2 Ra7 Ra2 Qd4 f4 Rc7 Qb3 Bh6 Rg2 Kd8 Qxb5 Rb7 Qxb7 Nf6 Nf3 Qd6 Qb6+ Kd7 fxg5 e6 Ng1 Ke8 Be3 Qe7 Rb2 Qxa3 Qxb8 Bxg5 Bf4 h5 g4 Bxf4 Qxc8+ Ke7 Rc2 Bc1 d4 Be3 Qxe6+ fxe6 Rd2 Ke8 
+
+[Event "Rated Blitz game"]
+[White "p13"]
+[Black "q13"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "13"]
+[WhiteElo "2057"]
+[BlackElo "1725"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 c3 d6 f3 d5 b4 Bd7 g4 d4 a4 e5 Ra3 Qe7 cxd4 Qd8 Rc3 exd4 Rb3 g6 a5 Qc8 Kf2 b6 Bg2 Qd8 Ba3 c5 h3 h6 Kg3 Nc6 Bf1 Qf6 g5 Qxf3+ Kh4 Qf5 e3 Qxb1 Rxb1 f6 Bg2 Rc8 Qf1 
+
+[Event "Rated Blitz game"]
+[White "p14"]
+[Black "q14"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "14"]
+[WhiteElo "2329"]
+[BlackElo "1380"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 c3 d6 Kd2 Kd7 Nh3 a5 Qc2 Ra6 d4 h5 Qg6 Qe8 a4 Rh7 Ng1 Nh6 e4 b5 b3 f5 Qg5 Nf7 h4 e5 Ba3 Nxg5 Kc1 g6 axb5 Be7 Kc2 fxe4 d5 c5 Nh3 Bf8 Bc1 a4 Nf4 Nc6 Nxh5 Rh6 bxa4 e3 a5 Nb8 Ra2 gxh5 Rg1 Bg7 Kd1 Nc6 g4 Qe7 f4 Rh7 Bd2 Nb4 hxg5 Nc6 Bc4 Nb8 Ra1 
+
+[Event "Rated Blitz game"]
+[White "p15"]
+[Black "q15"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "15"]
+[WhiteElo "1926"]
+[BlackElo "1605"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 a6 c3 a5 f3 d6 h3 a4 e3 Nf6 a3 c6 f4 b6 g3 h6 Qh5 Nxh5 Ke2 f6 f5 Rg8 Kf2 Kd7 Bb5 Ra6 Rh2 Ke8 Rg2 Nxg3 Bd3 d5 e4 b5 
+
+[Event "Rated Blitz game"]
+[White "p16"]
+[Black "q16"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "16"]
+[WhiteElo "1595"]
+[BlackElo "1678"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 b6 c3 c6 f3 c5 Qc2 Nc6 c4 Ba6 Qa4 Ne5 Qxd7+ Kxd7 Kf2 Ke6 f4 Rb8 e3 Ng6 Ra2 Kd7 Ke1 Nh6 b4 Nf5 b5 e6 d3 Nxf4 Rb2 Bc8 g3 Rb7 Ra2 Nh4 
+
+[Event "Rated Blitz game"]
+[White "p17"]
+[Black "q17"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "17"]
+[WhiteElo "1240"]
+[BlackElo "1542"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 c6 c3 c5 d3 a6 d4 d6 Ra2 h6 Nf3 h5 e4 Bf5 Be2 Nc6 Bd3 Bg6 Bc2 d5 Nbd2 Bf5 exd5 c4 Bb1 g6 Ne4 Na5 Ne5 Nc6 g4 Qd6 Nxg6 Nd8 Qd2 Nh6 Nxh8 Qg3 h3 hxg4 Qe2 Qg1+ Kd2 e6 Ng5 Bc5 Qd3 Kf8 Ra1 a5 Ke3 Kg7 
+
+[Event "Rated Blitz game"]
+[White "p18"]
+[Black "q18"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "18"]
+[WhiteElo "1373"]
+[BlackElo "1291"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 a6 d3 b6 e3 c6 g4 c5 Qd2 f5 h3 b5 Ke2 h5 Qa5 hxg4 Ra2 g6 e4 Rxh3 b3 Rg3 Rh3 fxe4 Qd2 Qa5 Qg5 Re3+ Qxe3 Kf7 Qd2 Bg7 Rh8 Ke6 Rh2 Nh6 Rh4 Ra7 Rh2 Qb4 Qe3 Bh8 c3 Qxa3 b4 g3 Qf3 Qxc3 Na3 Bg7 Qf4 e3 Bg2 Ng8 Rh3 Qxa3 Qd6+ Kf5 Qe5+ Bxe5 Bb2 Ke6 Kf1 
+
+[Event "Rated Blitz game"]
+[White "p19"]
+[Black "q19"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "19"]
+[WhiteElo "1274"]
+[BlackElo "2031"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 a6 d3 b6 c3 c6 e4 b5 Ne2 h6 b3 d6 Rg1 g5 h4 Qa5 Be3 e5 Nd4 f5 Nf3 Nf6 exf5 Be7 Qd2 Kf7 Nxe5+ Kg7 g4 Nbd7 Bh3 Nb6 Qb2 dxe5 Rh1 Bxa3 Bc5 Bxc5 Rxa5 Rd8 Qc2 Rb8 Qc1 
+
+[Event "Rated Blitz game"]
+[White "p20"]
+[Black "q20"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "20"]
+[WhiteElo "2274"]
+[BlackElo "1786"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 b6 d3 c6 Kd2 b5 d4 Qc7 e3 a5 e4 h6 a4 Qg3 hxg3 c5 Bd3 Ba6 dxc5 b4 Qe1 Nc6 Qe3 Nf6 Kd1 d6 Qe2 Rg8 Be3 Nh7 Bd2 
+
+[Event "Rated Blitz game"]
+[White "p21"]
+[Black "q21"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "21"]
+[WhiteElo "1636"]
+[BlackElo "1518"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 b6 c3 a6 e3 d6 Qe2 f6 d3 g6 a4 Bg4 Ra2 Ra7 Nh3 Qd7 Ng5 d5 Nxh7 c5 h3 Qc6 Ng5 Qxa4 Ne4 Nc6 Bb2 Qxa2 Ng3 Bf5 Nd2 Bh6 Qh5 
+
+[Event "Rated Blitz game"]
+[White "p22"]
+[Black "q22"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "22"]
+[WhiteElo "2299"]
+[BlackElo "1866"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 e3 d6 b3 Kd7 Bb2 h5 Nf3 Nc6 d3 g5 Nh4 d5 Qg4+ Kd6 a4 Bb7 Qxg5 Bg7 Be2 Nf6 Qxf6+ e6 Ra3 Bxf6 Nf3 b5 Kd1 Rg8 Ra1 Rb8 Re1 Qd7 d4 Qe8 Bc4 Qf8 Kc2 Rg5 h3 Bd8 Nbd2 Rg6 h4 Rg7 Be2 a5 Bd3 bxa4 Bf5 Ke7 e4 dxe4 d5 Rg3 Bg6 Kd6 dxe6 Ba8 e7 f5 Rad1 Rb7 Nxe4+ Kxe7 
+
+[Event "Rated Blitz game"]
+[White "p23"]
+[Black "q23"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "23"]
+[WhiteElo "1892"]
+[BlackElo "1791"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 d6 e3 a6 c3 b6 Qc2 Kd7 Bc4 d5 h3 Nf6 Bb5+ c6 Bc4 d4 cxd4 h6 Qf5+ Kd6 Qd5+ Kc7 Qe5+ Qd6 f3 Be6 h4 g6 Bxa6 Rh7 Ne2 Kd8 h5 gxh5 Rf1 Nd5 Bb5 Nc7 Qh8 Bc4 Qg8 Nba6 Rh1 
+
+[Event "Rated Blitz game"]
+[White "p24"]
+[Black "q24"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "24"]
+[WhiteElo "1628"]
+[BlackElo "1440"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 c3 c5 f3 d6 d4 Qd7 Be3 Nf6 b4 Qc7 Bf2 Qc6 c4 Nh5 Nd2 Nf4 Bh4 Bg4 Nb1 Kd7 Qa4 Rg8 Bf6 a5 Qc2 Bf5 Qd1 Ne6 bxc5 g6 Be5 Nxd4 Qc2 Nb3 Nd2 Qb5 c6+ Ke6 Bd4 a4 Nxb3 Qa5+ Kd1 Qd8 e4 Rh8 f4 axb3 c7 Nc6 cxd8=Q b5 Qxb3 b4 exf5+ gxf5 Qc2 Nxd8 h4 f6 Be3 Rxa2 Bd3 Rxc2 
+
+[Event "Rated Blitz game"]
+[White "p25"]
+[Black "q25"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "25"]
+[WhiteElo "2034"]
+[BlackElo "1620"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 c6 a3 d6 f3 d5 Qb3 Qd7 f4 a6 Nf3 Nh6 g3 Qc7 Kf2 a5 Qb5 cxb5 Kg2 b4 a4 Qd6 d3 Ng8 c4 h6 Nh4 Ra7 Bd2 e6 Bc3 Ne7 Nf3 f6 e3 e5 Rg1 Rh7 g4 Qd7 cxd5 Qd6 e4 Qa6 
+
+[Event "Rated Blitz game"]
+[White "p26"]
+[Black "q26"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "26"]
+[WhiteElo "1541"]
+[BlackElo "1535"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 b6 d3 d6 e3 Kd7 d4 e5 g4 f6 e4 Ke7 Ba6 Nxa6 c4 c6 g5 Nh6 Nf3 d5 Rf1 Be6 Bd2 Qd7 Bc1 Qc7 exd5 Bd7 d6+ Kf7 
+
+[Event "Rated Blitz game"]
+[White "p27"]
+[Black "q27"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "27"]
+[WhiteElo "1754"]
+[BlackElo "1398"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 e3 c5 d3 a6 f3 g5 g3 Ra7 Nc3 Qc7 Nce2 f5 d4 Qxg3+ Kd2 f4 Nxf4 b6 Bc4 Qf2+ Be2 Bb7 b4 d5 Rb1 cxd4 Ba3 Nf6 Bb2 Qxg1 Bf1 Bg7 Bc3 Kf7 Be2 e5 a3 Nfd7 b5 Bf6 Rb3 h6 
+
+[Event "Rated Blitz game"]
+[White "p28"]
+[Black "q28"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "28"]
+[WhiteElo "1870"]
+[BlackElo "2274"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 e3 c5 c3 b6 a3 g6 f3 Ba6 h4 Nc6 g4 Nh6 Rh3 d6 Qc2 Kd7 e4 d5 Bd3 Qc8 Bf1 f5 Qb2 Bxf1 b4 Qb7 Rg3 Bd3 Ra2 Nxb4 f4 Bg7 Nh3 a5 Ng5 Kc7 Qxb4 Ra7 Rc2 Rb8 
+
+[Event "Rated Blitz game"]
+[White "p29"]
+[Black "q29"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "29"]
+[WhiteElo "1556"]
+[BlackElo "1419"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 a3 b6 e3 c6 a4 e5 Na3 d5 Qh5 c5 f4 Ra7 Kf2 Bd6 Qxe5+ Kd7 Kg3 Ne7 Nf3 f5 Ra2 b5 Bd2 Re8 h3 Rc7 Qxg7 Rg8 Nc4 h5 Nxd6 h4+ Kxh4 c4 Rg1 Nc6 Ba5 Nb8 Qh6 cxd3 Nh2 d2 
+
+[Event "Rated Blitz game"]
+[White "p30"]
+[Black "q30"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "30"]
+[WhiteElo "1875"]
+[BlackElo "1906"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 c6 d3 d6 a3 d5 Nd2 g6 e4 Qc7 c3 Qa5 Qf3 Nh6 c4 g5 Kd1 Be6 g4 Qc3 Nh3 f5 Rb1 c5 cxd5 Qxc1+ Kxc1 Kd8 Qe2 Ng8 Nxg5 
+
+[Event "Rated Blitz game"]
+[White "p31"]
+[Black "q31"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "31"]
+[WhiteElo "1562"]
+[BlackElo "2152"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 d6 c3 Kd7 f3 d5 c4 b6 Kf2 Nf6 d4 Bb7 Qc2 a6 Be3 h5 g3 Kc8 Qc3 g6 Nh3 dxc4 Ke1 Nfd7 Bh6 Bc6 Ng1 a5 Nd2 g5 f4 Bd5 Nb1 Be6 Nf3 Nc6 fxg5 Ncb8 Qe3 a4 Bg2 Rxh6 Qd2 Qe8 e4 axb3 Ke2 Qd8 Qb4 Bd5 Nh4 Nf6 a3 
+
+[Event "Rated Blitz game"]
+[White "p32"]
+[Black "q32"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "32"]
+[WhiteElo "1630"]
+[BlackElo "1783"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 d6 e3 Kd7 a3 d5 Qe2 Ke6 e4 Kd6 Qg4 Qe8 h3 b6 Qxg7 a6 Ne2 Kd7 b4 dxe4 g4 f6 d3 Qh5 Qg6 Qh6 Rg1 Qh4 c4 c6 Qg7 Ra7 dxe4 c5 
+
+[Event "Rated Blitz game"]
+[White "p33"]
+[Black "q33"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "33"]
+[WhiteElo "2226"]
+[BlackElo "1745"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 b5 a3 d6 a4 e5 Ra3 Qd7 Nh3 f5 Qe1 h5 g4 Kd8 Rb3 Nc6 f4 Be7 c4 hxg4 Kd1 e4 Qa5 g6 Nf2 Rb8 Qd2 Na5 Qc2 exd3 cxb5 Nc4 b6 Rxh2 Ra3 g3 
+
+[Event "Rated Blitz game"]
+[White "p34"]
+[Black "q34"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "34"]
+[WhiteElo "1217"]
+[BlackElo "1432"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 a6 b3 b6 c3 d6 Bb2 Be6 Qc2 Nd7 Qd1 Bh3 d4 Ngf6 f4 e5 Qd2 Bf5 Na3 h5 Nb5 Bc2 Rd1 exd4 Qd3 Rh6 Qxd4 Nh7 Qxg7 Bb1 Qg3 Re6 a4 f6 Bc1 Re4 Qd3 a5 b4 Rxf4 Qe4+ Ne5 Qe3 Ra7 Nh3 Rb7 Nf2 f5 Ba3 Bh6 Rg1 c5 Nd3 cxb4 Rh1 Rf2 Qc1 Bd2+ 
+
+[Event "Rated Blitz game"]
+[White "p35"]
+[Black "q35"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "35"]
+[WhiteElo "1742"]
+[BlackElo "1979"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 c6 b3 c5 c3 d6 e4 Qc7 Qh5 h6 Qh4 Nd7 h3 e5 Qh5 Nb8 Bf4 Qc6 Qd1 Qxe4+ Be3 g6 Ke2 Qxe3+ Kxe3 Kd8 Qf3 f5 g3 e4 Bg2 g5 Qg4 Nf6 Qh4 exd3 Bf1 Ne4 b4 Be6 Be2 b5 Kxd3 Nd2 f3 d5 f4 Rh7 Nxd2 
+
+[Event "Rated Blitz game"]
+[White "p36"]
+[Black "q36"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "36"]
+[WhiteElo "2210"]
+[BlackElo "1227"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 a3 b5 b3 b4 f4 f5 g3 e5 fxe5 Nc6 d4 Qg5 Nh3 Qd2+ Bxd2 Rb8 e3 Nd8 Ba6 h5 Nf4 c5 Nxh5 Rb5 Ke2 Rb6 axb4 cxb4 Qe1 Nc6 Bxc8 Be7 c4 Nf6 Qf2 Bf8 g4 a6 Ra3 Nxg4 Kf1 Na5 Qg2 Nb7 Qf3 Rh7 Ke1 Kf7 e4 Bc5 h3 Nd6 
+
+[Event "Rated Blitz game"]
+[White "p37"]
+[Black "q37"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "37"]
+[WhiteElo "2259"]
+[BlackElo "2115"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 c3 a5 b3 d6 Qc2 g5 f4 f5 Bb2 Kf7 Kd1 c6 Kc1 Nh6 h3 Kg8 a3 Qd7 e4 fxe4 Qe2 Qf5 fxg5 Qxf1+ Kd2 e3+ Qxe3 Bd7 Ne2 Ng4 Rh2 Qf4 Ng3 d5 Ra2 h6 Qxf4 d4 Ke2 Ra7 
+
+[Event "Rated Blitz game"]
+[White "p38"]
+[Black "q38"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "38"]
+[WhiteElo "1921"]
+[BlackElo "1287"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 d6 d3 b6 a3 Kd7 h4 c5 b4 f5 Rh2 Na6 Kd2 b5 Rh1 g6 g3 e5 Ra2 g5 a4 d5 Na3 Nb8 Nxb5 h5 e4 a6 exd5 Ke7 d4 Bh6 Kc3 Kf6 Qe1 Be6 Kd2 e4 f4 Qd6 c4 Nc6 dxe6 gxf4 Qd1 Qe5 Qf3 Nd8 e7 Ra7 Rc2 Qd5 Na3 a5 Nb5 Rxe7 Ke2 
+
+[Event "Rated Blitz game"]
+[White "p39"]
+[Black "q39"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "39"]
+[WhiteElo "2211"]
+[BlackElo "1441"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 d6 a3 b6 f3 a6 g4 e5 h4 Kd7 e4 Qxh4+ Ke2 Ne7 Rh3 Bb7 Rh1 g6 Qb3 b5 Qe6+ Kc6 Bh3 b4 Qxf7 Ra7 Qg7 b3 g5 h6 d4 Nd7 Qg8 Bc8 Kd3 
+
+[Event "Rated Blitz game"]
+[White "p40"]
+[Black "q40"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "40"]
+[WhiteElo "1842"]
+[BlackElo "2367"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 b6 a3 a6 d3 a5 a4 d6 h3 Bg4 Qd2 Qd7 Na3 Qe6 Qe3 Qf5 Qd2 Kd7 Nc4 Qxf2+ Kd1 Qf5 Qg5 Nf6 Nxa5 Nd5 c3 Kd8 Bd2 Nd7 Qxf5 Rxa5 h4 b5 Qe4 f6 Qe5 c6 Nh3 c5 Qxd5 Ra7 Rb1 Kc7 Qxd6+ Kd8 Rg1 Bh5 Qxd7+ Kxd7 g4 Ra8 Ra1 Kc7 b4 e5 Bg5 Bg6 Kc1 Rg8 h5 
+
+[Event "Rated Blitz game"]
+[White "p41"]
+[Black "q41"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "41"]
+[WhiteElo "1813"]
+[BlackElo "2223"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 c6 a3 b6 d3 b5 Ra2 g6 Nc3 c5 Kd2 a6 g4 b4 e3 bxa3 Be2 h5 Nf3 h4 Bf1 a5 Nxh4 f5 Nxf5 Ra6 Qf3 Rc6 Ng7+ Bxg7 Ne2 Bb7 Bh3 Bc8 d4 Rxh3 Rb2 Ra6 Nc3 cxd4 Rd1 Bf8 Rb1 Bg7 Rf1 Qc7 Qg2 a4 Qd5 Rc6 exd4 Qe5 bxa4 a2 
+
+[Event "Rated Blitz game"]
+[White "p42"]
+[Black "q42"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "42"]
+[WhiteElo "1961"]
+[BlackElo "1649"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 d6 a3 b6 b3 Kd7 c4 Nh6 f3 Rg8 f4 Nf5 Nh3 g5 Qc2 Bb7 e4 Rg6 Qc3 Nh4 c5 Bc8 Qh8 Rf6 Ra2 a6 Nc3 Kc6 Qxh7 e5 Kd1 Be7 Qxf7 Ng6 Bb2 Bxh3 Bc4 gxf4 Bc1 Bc8 Qxg6 b5 Qg8 Bb7 Bf7 Rh6 Be6 a5 Bf7 Qxg8 Nd5 Rh5 Re1 Bf6 Nxf4 Rf5 Nh5 Rg5 Bxg8 Rf5 Re2 Rf1+ Kc2 Rf5 
+
+[Event "Rated Blitz game"]
+[White "p43"]
+[Black "q43"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "43"]
+[WhiteElo "1558"]
+[BlackElo "1972"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 c3 d6 e3 d5 Nf3 c6 g3 e5 Nxe5 Ba3 d4 Qg5 Nxf7 Qh6 Nxh8 Qxe3+ Qe2 Bd6 g4 Ne7 Bh3 Bc5 Rf1 h5 b3 Qxe2+ Kxe2 Nf5 
+
+[Event "Rated Blitz game"]
+[White "p44"]
+[Black "q44"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "44"]
+[WhiteElo "2290"]
+[BlackElo "2001"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 e3 a6 a3 c6 Qf3 g5 b3 d5 e4 Be6 h3 Bxh3 Ke2 Bg7 Qg4 Qc8 Qh4 g4 c4 Qe6 Kd3 dxe4+ Ke2 Qd6 Ke3 e5 g3 Bf6 Ke2 
+
+[Event "Rated Blitz game"]
+[White "p45"]
+[Black "q45"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "45"]
+[WhiteElo "2196"]
+[BlackElo "1870"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 b6 a3 c6 d3 a6 Kd2 h6 h3 b5 d4 Rh7 g4 b4 Bb2 d5 Ra2 Bd7 g5 Bc8 Nf3 Bd7 Kc1 a5 Ra1 Na6 Nc3 Rh8 Nh4 hxg5 Nxd5 Bg4 Ra2 Qb6 Qd2 Nf6 c4 c5 Kd1 cxd4 f4 Nxd5 a4 Qb5 Kc2 Qc6 Ng2 Nf6 Rg1 gxf4 Nxf4 Bd7 
+
+[Event "Rated Blitz game"]
+[White "p46"]
+[Black "q46"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "46"]
+[WhiteElo "2241"]
+[BlackElo "1682"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 a6 e3 d6 Ke2 b6 d4 Bg4+ f3 c6 Qe1 e5 Qh4 Bc8 Qxd8+ Kxd8 dxe5 Ke7 Kf2 Nf6 e4 c5 c4 Kd7 f4 Kc6 Be3 Nxe4+ Ke1 Kb7 h3 Kc6 Bf2 Bf5 Bd3 Rg8 Bc2 Kc7 Be3 d5 b4 h6 Kf1 Nd2+ Ke2 dxc4 Nf3 g5 Kf2 gxf4 Nh2 Bd7 Bf5 Kb7 bxc5 Rxg2+ Kxg2 Be6 Bg4 Kc8 h4 Nc6 Re1 fxe3 Bh5 b5 
+
+[Event "Rated Blitz game"]
+[White "p47"]
+[Black "q47"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "47"]
+[WhiteElo "1387"]
+[BlackElo "1389"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 d6 d3 d5 a3 d4 Kd2 g5 a4 Nh6 h4 Qd5 e4 Nd7 b4 Nc5 Qg4 Qd6 Bb2 Qe6 Qh3 Qxh3 Rh2 Bd7 gxh3 Ng8 c3 O-O-O cxd4 h6 a5 g4 Nf3 Nb3+ Kd1 b5 a6 
+
+[Event "Rated Blitz game"]
+[White "p48"]
+[Black "q48"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "48"]
+[WhiteElo "1838"]
+[BlackElo "2306"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 d6 e3 d5 b3 Kd7 d3 Na6 b4 f5 Nc3 Ke6 Kd2 Nxb4 Na4 Bd7 h4 Qc8 Kc3 Bxa4 Rb1 c5 g3 Na2+ Kb2 g5 h5 Bc6 d4 Be8 Qe2 g4 Qa6+ Qc6 Bd3 Rb8 Nh3 Nf6 h6 Nh5 Qxa7 Qb6+ Qxb6+ Kf7 c4 Ng7 cxd5 Rc8 Bf1 Bb5 Kb3 Rc7 Qd6 Bc4+ Bxc4 gxh3 Bd3 Ne8 Qd7 Ng7 Bd2 Nh5 Rbg1 Rc6 
+
+[Event "Rated Blitz game"]
+[White "p49"]
+[Black "q49"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "49"]
+[WhiteElo "1307"]
+[BlackElo "2061"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 c6 c3 b6 e3 b5 g3 c5 Qb3 a6 d4 c4 Bh3 a5 Bd2 g6 g4 Nh6 Bg2 Nc6 Bf1 Nxd4 Qa4 Nc6 Bc1 Rg8 g5 Ng4 f3 Bh6 Qd1 f5 fxg4 Na7 h3 Bxg5 Qe2 Ba6 h4 Bc8 Bd2 Rf8 gxf5 Bf6 Qxc4 Bd4 Ra2 Bc5 Qe4 Bxa3 Qe5 
+
+[Event "Rated Blitz game"]
+[White "p50"]
+[Black "q50"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "50"]
+[WhiteElo "2244"]
+[BlackElo "1572"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 b3 d6 Kd2 c5 Na3 Qc7 c4 Nf6 d4 a6 e4 Nd5 Ne2 Nb4 Ng3 a5 Kc3 Kd8 dxc5 Bg4 Qd3 Rg8 Nb1 g5 Bb2 Rg7 Ba3 Bd1 Bb2 b6 Ne2 Bxb3 Kd4 a4 Qd1 Ra5 Rg1 Qd7 Ke3 Bxa2 Nd2 Ra8 
+
+[Event "Rated Blitz game"]
+[White "p51"]
+[Black "q51"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "51"]
+[WhiteElo "1526"]
+[BlackElo "1465"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 b6 a3 b5 b3 a6 c3 f6 Nh3 h6 Kd2 Nc6 Qc2 Rb8 b4 f5 f4 Ra8 Nf2 e6 h3 Rb8 Rg1 Na5 Ne4 Nc6 Nd6+ Bxd6 g3 Be5 Qa4 Nce7 Qxb5 Nc6 Qxb8 g6 Ke1 Nf6 a4 Qe7 d4 d6 Qb6 Kd7 Qb8 Qd8 Kf2 Qg8 e3 Ke8 fxe5 dxe5 Kg2 Nxb8 Nd2 Ne4 Nb1 Nf2 Bd2 
+
+[Event "Rated Blitz game"]
+[White "p52"]
+[Black "q52"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "52"]
+[WhiteElo "1689"]
+[BlackElo "2046"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 a3 b6 Kd2 b5 f3 d6 f4 e5 Nf3 Bf5 Qe1 g5 h4 b4 Nh2 Bg4 c3 d5 c4 Nh6 Rg1 Bc8 Rh1 exf4 Qg3 Qc7 Kd1 d4 hxg5 Ng4 Qxg4 
+
+[Event "Rated Blitz game"]
+[White "p53"]
+[Black "q53"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "53"]
+[WhiteElo "2101"]
+[BlackElo "1315"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 a6 e3 a5 d3 d6 g4 b6 f4 Be6 Bd2 Nh6 Nh3 Bxa2 Qa4+ Nd7 Qd4 Bb3 Qxd6 Bc4 Qxe7+ Bxe7 f5 c5 f6 Bxd3 fxe7 Be2 Ng1 c4 Bxe2 Ng8 e4 h6 Nh3 f5 Kd1 b5 b4 Ne5 gxf5 
+
+[Event "Rated Blitz game"]
+[White "p54"]
+[Black "q54"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "54"]
+[WhiteElo "1406"]
+[BlackElo "2109"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 b3 c5 d3 c4 g3 b6 Kd2 e6 e3 b5 Qf3 d5 Qxd5 e5 Qc6+ Nd7 Ra2 Qh4 Qxb5 Qxg3 Qa4 cxb3 Qc6 Rb8 Qc3 Rb5 Qc6 Rb8 Qf6 Ba6 Qxe5+ Be7 Qxg3 Bb4+ Kd1 Rb6 Qg4 Rb7 Nc3 b2 Qf5 Bxd3 h4 Bxc3 Qe4+ Kf8 Qxb7 bxc1=B Qe4 Ne5 Ne2 
+
+[Event "Rated Blitz game"]
+[White "p55"]
+[Black "q55"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "55"]
+[WhiteElo "1432"]
+[BlackElo "1354"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 d6 a3 b6 e3 d5 Qh5 Bg4 Qxf7+ Kd7 Qh5 Qe8 b4 Ke6 a4 Qxh5 Nh3 Qg6 Nc3 c5 Ng1 Ke5 a5 Bf3 h3 Nh6 b5 Qg5 Nd1 Bxg2 c3 g6 Ra2 e6 e4 d4 Ra1 Na6 Be2 Bg7 Bf3 Kd6 Ne3 Nb4 
+
+[Event "Rated Blitz game"]
+[White "p56"]
+[Black "q56"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "56"]
+[WhiteElo "1649"]
+[BlackElo "1644"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 d3 c5 c3 c4 f3 Qb6 h4 Kd8 g4 g6 Qc2 h5 Bg2 Bg7 g5 Nh6 Qd1 Bf6 Qc2 Bg7 f4 Qc5 Qb3 b5 Qa2 a5 Nh3 Bxc3+ Bd2 Bf6 Rg1 Bg7 Bxa5+ Qc7 Kf2 Rf8 Ke3 e6 Rf1 Bh8 Rc1 c3 Qd5 Re8 Ng1 Nc6 Qf3 Rxa5 Rf1 Qd6 Nd2 Qe5+ Ne4 Ng4+ Qxg4 
+
+[Event "Rated Blitz game"]
+[White "p57"]
+[Black "q57"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "57"]
+[WhiteElo "1919"]
+[BlackElo "1605"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 d6 b3 Kd7 c3 Kc6 f4 Bd7 Kf2 a6 h4 Bh3 g4 b6 Qe1 h5 Bg2+ Kc5 Kg3 c6 Kf2 Bxg4 Qd1 a5 Qf1 Nd7 Rh3 Nh6 Bf3 Rg8 Bxc6 Qb8 Rf3 Qc8 Nh3 Rb8 d4+ Kxc6 b4 Kd5 Rd3 
+
+[Event "Rated Blitz game"]
+[White "p58"]
+[Black "q58"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "58"]
+[WhiteElo "1800"]
+[BlackElo "1329"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 a6 b3 a5 Kd2 a4 Kc3 c5 Bb2 Ra7 Bc1 d6 g3 c4 d4 Qa5+ b4 Na6 Ba3 Nc5 Bc1 g5 Be3 Qb6 h4 Nd7 Nd2 gxh4 Nb1 Qxd4+ Kxd4 f6 Kxc4 Ne5+ Kd4 h3 Nxh3 b5 Qe1 Be6 Bg5 a3 e4 Bc8 Qd1 Be6 Qg4 Nd3 Qe2 Nc5 Nc3 Bc8 Bf4 Rd7 Bg5 
+
+[Event "Rated Blitz game"]
+[White "p59"]
+[Black "q59"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "59"]
+[WhiteElo "2083"]
+[BlackElo "1397"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 d6 a3 a5 e4 Na6 Nc3 Bf5 Nf3 Be6 Qe1 Qc8 Nb1 Bh3 d4 Qf5 a4 Rd8 Qe2 h6 exf5 Bg4 Kd1 Bh3 Ra2 b5 g4 Bg2 Qd3 f6 b4 Rb8 Ra1 Rc8 Ng5 Bf3+ Be2 Ra8 Rg1 Ra7 Qxf3 c6 Ba3 bxa4 Qe3 Kd7 Qd3 axb4 Nf3 g6 c3 Rh7 Rg3 Bg7 c4 g5 Qb3 Kc7 Qxb4 Kd8 Ne1 Kc7 Qb5 Rh8 Bb4 e5 
+
+[Event "Rated Blitz game"]
+[White "p60"]
+[Black "q60"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "60"]
+[WhiteElo "1486"]
+[BlackElo "1376"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 b6 Ke3 a5 g3 Nh6 Kd4 g6 b4 Rg8 e3 Bb7 Ke5 e6 Qg4 Na6 Qh5 Qc8 Nh3 d5 c4 gxh5 bxa5 Rh8 Nc3 Qd8 Bb2 Kd7 Be2 Rb8 Bf3 dxc4 Nd5 Nc5 Nxc7 Nf5 Bxh5 Qe8 
+
+[Event "Rated Blitz game"]
+[White "p61"]
+[Black "q61"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "61"]
+[WhiteElo "1447"]
+[BlackElo "1328"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 b6 c3 c6 e3 b5 Be2 d5 g4 h6 Nf3 d4 cxd4 b4 Nbd2 Ba6 Nb3 Qc7 h3 Kd7 Ne5+ Ke8 Na5 Qxa5 d5 Qxa2 dxc6 Rh7 Bf3 Nf6 b3 Ne4 Kf1 g5 Bxe4 Qb1 Rg1 Bc8 Bh1 Nxc6 f4 Bd7 
+
+[Event "Rated Blitz game"]
+[White "p62"]
+[Black "q62"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "62"]
+[WhiteElo "1509"]
+[BlackElo "2057"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 d6 e3 b6 d3 Kd7 c3 b5 Bb2 b4 Qc2 g6 Qc1 Bh6 Qd1 Kc6 Qg4 Bxe3 Qf5 h5 f4 e5 Bc1 Bc5 Ba3 Bf2+ Ke2 a6 Nd2 Qe8 Re1 Bc5 Ne4 Rh6 h3 Be6 g3 Kd5 Nf3 Nd7 Qxh5 Bb6 Ned2 bxa3 Rh2 Rc8 Nh4 Ne7 Qg5 Rh7 Kf3 f6 
+
+[Event "Rated Blitz game"]
+[White "p63"]
+[Black "q63"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "63"]
+[WhiteElo "2328"]
+[BlackElo "2389"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 a6 Kc3 b5 h4 a5 Bg5 e6 Qd2 Nh6 a4 Bd6 Qf4 g6 Nd2 e5 g3 Ra7 Qf3 f5 Rh2 b4+ Kb3 O-O Rh1 Na6 Qxf5 Rb7 d4 Ng4 d5 Kg7 Qe6 Re8 Kc4 Qf6 Rd1 
+
+[Event "Rated Blitz game"]
+[White "p64"]
+[Black "q64"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "64"]
+[WhiteElo "1848"]
+[BlackElo "1465"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 c6 a3 d6 c3 Bh3 Qb3 h6 g4 Qa5 a4 g6 Nf3 Qc7 Qd1 Qc8 b4 Ra7 Bg2 Qd8 e4 g5 Kc2 Nd7 Na3 Ra8 e5 Nb6 Qe2 Bg7 Bf4 c5 Nd2 Qc7 Kb1 c4 Qf1 Bxe5 f3 Rb8 Qf2 Nf6 Nc2 Bxc3 Re1 Qd7 d4 a5 b5 Qc7 Bxd6 O-O Bf4 Bxd4 
+
+[Event "Rated Blitz game"]
+[White "p65"]
+[Black "q65"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "65"]
+[WhiteElo "2343"]
+[BlackElo "1230"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 c6 d3 b6 e3 d6 h4 d5 Qa4 Bd7 Qa3 a5 Ne2 e6 g3 Bd6 Kd2 Bc7 f3 h6 Qe7+ Nxe7 Kd1 Qc8 Kd2 f5 Rg1 Qd8 e4 e5 exf5 Ra6 Bh3 Ra8 Rh1 a4 Rf1 Rg8 c4 Bc8 g4 Ra6 Ng3 dxc4 Rf2 Qd5 Bg2 Ng6 
+
+[Event "Rated Blitz game"]
+[White "p66"]
+[Black "q66"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "66"]
+[WhiteElo "1899"]
+[BlackElo "1609"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 a6 a3 d6 c3 Kd7 d3 b5 e4 h6 Qf3 c5 Bxh6 a5 h4 Qc7 h5 a4 Qf5+ e6 g4 Be7 Qf4 Qb6 g5 Qc7 Bg2 Qb6 Nd2 Qd8 Qg3 b4 f3 c4 f4 Qf8 bxc4 Kc7 e5 Bf6 Bf3 Ne7 Bd5 Kd7 Rh2 Qd8 Qg4 Ke8 Rh1 
+
+[Event "Rated Blitz game"]
+[White "p67"]
+[Black "q67"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "67"]
+[WhiteElo "2115"]
+[BlackElo "1689"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 a3 a5 c3 b6 Qb3 h6 Qa2 e5 Kd1 g6 Kc2 g5 Qc4 c6 Nd2 Ne7 Qf4 Rg8 e4 f5 exf5 Ra6 Qe3 Bg7 Ndf3 g4 Kd2 Bh8 Qxe5 
+
+[Event "Rated Blitz game"]
+[White "p68"]
+[Black "q68"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "68"]
+[WhiteElo "1933"]
+[BlackElo "1952"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 a6 d3 d6 Kd2 d5 g4 Bxg4 Bg2 c6 Bf3 d4 Bb2 Be6 Bh5 Bh3 Qc1 Bf1 f3 Nf6 e3 b6 Bg4 b5 a3 dxe3+ Kxe3 Ng8 Nd2 e6 Kf2 Qd7 Bf5 h6 Bh7 Qd4+ Kxf1 c5 Qb1 Qe4 h3 Qe3 Be5 g5 Ne2 
+
+[Event "Rated Blitz game"]
+[White "p69"]
+[Black "q69"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "69"]
+[WhiteElo "1848"]
+[BlackElo "1323"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 b6 a3 d6 e3 b5 Nc3 g6 Bd2 Bf5 Nd5 Bd7 c3 Bc8 Qc1 Kd7 b3 Ba6 Nf3 g5 Nf4 h6 a4 e5 Qb2 Bc8 Nxe5+ dxe5 axb5 f6 f3 Bg7 b4 Ba6 Qa3 Bf8 Rc1 f5 Ke2 Ne7 d4 exf4 Qa5 Qc8 h4 Rh7 c4 Rf7 Qa2 h5 Qa5 Rh7 Qa4 Rh6 Rc2 Rh7 Kd3 Nec6 b6 Qe8 
+
+[Event "Rated Blitz game"]
+[White "p70"]
+[Black "q70"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "70"]
+[WhiteElo "1746"]
+[BlackElo "2093"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 b6 a3 b5 Kd2 c6 f3 b4 Ra2 c5 f4 d6 g4 Na6 Ke1 Nb8 h3 Nc6 Rh2 h6 Nc3 Be6 Kf2 g5 fxg5 Bd7 Rg2 f5 Nf3 Nf6 Nb1 c4 Ne5 Na5 Ng6 Bc8 Nc3 Rh7 Ra1 Nb7 d4 Nd5 Be3 fxg4 Nxd5 Kd7 Nxf8+ Qxf8+ Nf6+ Kd8 Qc1 Bf5 c3 Rb8 Ke1 e5 Ne8 
+
+[Event "Rated Blitz game"]
+[White "p71"]
+[Black "q71"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "71"]
+[WhiteElo "1359"]
+[BlackElo "2086"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 d6 a3 a6 b3 Kd7 d4 b5 Bg5 f6 Nc3 h6 e3 b4 Be2 Ke6 Bg4+ f5 Bh5 Bd7 Bxh6 Bc8 Nb5 a5 Qe2 Rh7 f3 Ra6 Qf2 Nf6 Kf1 Nd5 Be8 f4 Nxd6 gxh6 
+
+[Event "Rated Blitz game"]
+[White "p72"]
+[Black "q72"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "72"]
+[WhiteElo "1793"]
+[BlackElo "1665"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 c6 e3 c5 d3 d6 Ne2 Qa5+ Qd2 Nc6 Qc3 Nb8 Kd2 g6 Ng1 Bh3 d4 d5 Bb5+ Nd7 Ke2 e6 Kd2 h5 Kd3 Ne7 Qe1 Qc3+ Ke2 Bh6 g4 Rg8 Qd1 g5 Nxc3 a5 Ba6 O-O-O Bxb7+ 
+
+[Event "Rated Blitz game"]
+[White "p73"]
+[Black "q73"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "73"]
+[WhiteElo "2113"]
+[BlackElo "2363"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 c6 d3 b6 Kd2 d6 Kc2 Qc7 Na3 c5 b4 f6 h3 Ba6 Qe1 Kf7 Kd1 Qd8 Nb5 f5 d4 e5 Kc2 Nf6 d5 Ng4 f4 Rg8 Be3 e4 bxc5 Nxe3+ Kc1 g5 Qd1 Ke7 h4 Ke8 g4 Bg7 Qa4 Qf6 Qb4 Qf8 Rh2 Nc6 Rf2 Nxf1 gxf5 Bd4 Qb2 Kd8 hxg5 Bxc5 c4 Ne3 Qf6+ Qxf6 a3 Bd4 Rf1 Rxg5 dxc6 Be5 Nh3 Bxa1 Nf2 
+
+[Event "Rated Blitz game"]
+[White "p74"]
+[Black "q74"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "74"]
+[WhiteElo "2212"]
+[BlackElo "2080"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 d6 a3 Kd7 e3 d5 e4 Ke8 Nh3 Nf6 Rg1 h5 Qd2 a5 b4 dxe4 Kd1 Qd6 dxe4 Nfd7 f4 Qb6 Qe2 f5 Ra2 g6 Bd2 Qe6 Qf3 Rg8 Rh1 Ne5 Ke2 Ra7 c4 a4 Kf2 Qf6 Ke2 Ra8 Nf2 b6 Nh3 Nbd7 Kd1 Nxc4 e5 Nb2+ Kc1 Rb8 Ba6 Bxa6 e6 Bb7 
+
+[Event "Rated Blitz game"]
+[White "p75"]
+[Black "q75"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "75"]
+[WhiteElo "1786"]
+[BlackElo "2243"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 d6 a3 b6 c3 a6 b4 c5 Bb2 h5 Qc2 Nd7 Qb3 Ngf6 g4 Nb8 Nf3 Bb7 Ng1 d5 Qc2 g6 d3 Nfd7 Qd2 d4 b5 Bh6 Qg5 Nf8 e4 Qd6 Qe5 Qc7 Qe6 Nh7 Qe5 Nd7 a4 Bc8 g5 c4 Ba3 Ndf6 Bb4 Kd8 Kd2 Nxe4+ Kc1 
+
+[Event "Rated Blitz game"]
+[White "p76"]
+[Black "q76"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "76"]
+[WhiteElo "1655"]
+[BlackElo "2155"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 a3 b6 f3 a6 f4 Nh6 Nf3 Rg8 e4 d5 Bxa6 b5 Kf1 f5 Kg1 Bxa6 Qa4 Ng4 Qa5 fxe4 c4 h5 d3 Bb7 dxe4 e6 Bd2 Nc6 Bc3 e5 Qa4 Bxa3 Nbd2 Ne7 Nf1 Ba6 Rb1 h4 Qxa6 Qc8 Qxa8 Nf2 Qxa3 Nc6 b4 Nd3 Rc1 bxc4 Bd2 Ke7 Rxc4 Nd8 Rd4 Ke8 Rxd5 Ne1 Qc3 h3 Qxe5+ Qe6 Bc1 
+
+[Event "Rated Blitz game"]
+[White "p77"]
+[Black "q77"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "77"]
+[WhiteElo "2385"]
+[BlackElo "1975"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 a6 b3 b6 d3 a5 Nh3 Ba6 c4 Bxc4 b4 Ba6 Ng1 b5 Qb3 d6 Bd2 Qd7 a4 Nh6 f4 e5 Be3 Kd8 Bc5 Qg4 axb5 Ke7 h3 g5 h4 Ra7 Rxa5 Bg7 b6 Kf6 Qb2 Rd8 Nc3 cxb6 Na4 Rc8 Kf2 Ke6 hxg5 b5 g3 Nd7 Qc2 d5 g6 Rc6 e4 Qxg3+ Kxg3 Rb7 Ne2 Nb8 Kh3 Rbb6 Nac3 Bb7 Rh2 Ng8 d4 
+
+[Event "Rated Blitz game"]
+[White "p78"]
+[Black "q78"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "78"]
+[WhiteElo "2107"]
+[BlackElo "2223"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 e3 b6 Ke2 b5 Na3 Bb7 b4 Bc8 h4 Qb6 Ke1 Na6 c3 Qa5 Qc2 Nb8 Bb2 Nh6 Bxb5 Qd8 Ke2 d6 Rd1 e6 Qe4 Be7 d3 Bg5 Rh3 Nf5 Nc2 Bf4 f3 a5 Rh1 f6 Rf1 g5 hxg5 
+
+[Event "Rated Blitz game"]
+[White "p79"]
+[Black "q79"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "79"]
+[WhiteElo "2287"]
+[BlackElo "1297"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 e3 d6 c3 c5 Ba6 g5 Qf3 Nxa6 Qd1 Qd7 Qf3 Nc7 Na3 Nh6 Bb2 f6 Qe4 d5 h4 Rg8 Qc2 b5 O-O-O Nf5 c4 Ne6 h5 a5 Ne2 Nf4 Rde1 Ng3 exf4 h6 Be5 Qc7 Qe4 Kd8 f3 Qb6 f5 Ba6 Qd3 bxc4 Nb1 c3 Ng1 Rb8 Qxc3 fxe5 f4 exf4 Qe5 Rh8 Nc3 Qd6 a4 Bc4 Qxe7+ Qxe7 Nxd5 Bg7 Rh3 Qa7 Re8+ 
+
+[Event "Rated Blitz game"]
+[White "p80"]
+[Black "q80"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "80"]
+[WhiteElo "1369"]
+[BlackElo "2320"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 b6 e3 b5 Ke2 b4 Ke1 c6 Bc4 a6 Ne2 d6 d4 e6 Bb3 f6 Nbc3 Qc7 Nb5 c5 Qd3 Qb6 c3 f5 Nf4 Qxb5 Kd2 Qc6 Ke1 Kd7 Nh5 
+
+[Event "Rated Blitz game"]
+[White "p81"]
+[Black "q81"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "81"]
+[WhiteElo "1285"]
+[BlackElo "1452"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 b6 c3 d6 f3 b5 Kf2 Nh6 Ra2 a6 d3 c6 a4 Nd7 Qb3 bxa4 Ra1 Nb8 Qd5 Kd7 Nh3 Qe8 Qa2 e6 e4 Rg8 Qb3 Nf5 Bd2 Qd8 Ra2 a5 Ra1 Nh6 Qd1 Bb7 Qc1 e5 Ng1 Qf6 Na3 Ke6 Ke2 Qe7 Bxh6 d5 Nb1 Qf6 Ra2 c5 Bxg7 Qf5 Na3 Rh8 Kf2 Kd6 
+
+[Event "Rated Blitz game"]
+[White "p82"]
+[Black "q82"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "82"]
+[WhiteElo "2208"]
+[BlackElo "1697"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 a6 d3 d6 Kd2 b6 b3 Nf6 Ra2 b5 g4 e6 f4 Ng8 Ra1 Qd7 Bg2 g6 c3 f5 Bb2 h6 gxf5 h5 e3 Rh7 Nh3 a5 Bxa8 a4 Bc1 Bb7 Qc2 Bd5 Bc6 gxf5 d4 Bg7 Ng1 Bc4 Ba8 c6 Ke1 Kf7 Ne2 Bh8 Kf1 
+
+[Event "Rated Blitz game"]
+[White "p83"]
+[Black "q83"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "83"]
+[WhiteElo "1271"]
+[BlackElo "1578"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 e3 d6 Ke2 d5 a3 Be6 g3 a6 Bh3 g6 Qf1 Qc7 g4 Kd8 Bg2 h5 Ra2 f5 Qd1 Qa5 Nh3 Qb5+ Ke1 Bg7 c4 fxg4 Nc3 Bf8 
+
+[Event "Rated Blitz game"]
+[White "p84"]
+[Black "q84"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "84"]
+[WhiteElo "2335"]
+[BlackElo "2373"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 b6 b3 d6 e3 b5 Bb2 Ba6 Qc1 e6 g3 Nf6 Bh3 Qc8 Kf1 Qd8 Ne2 c6 d3 h6 Qc2 Ng8 Nd4 Qe7 Ba3 Rh7 Nd2 Qd7 N4f3 Nf6 Bxd6 Rh8 Be7 Rh7 Bd6 Ne4 Bb4 Qc8 Ke1 Be7 Qd1 c5 Bg4 Nxc3 Rf1 g5 
+
+[Event "Rated Blitz game"]
+[White "p85"]
+[Black "q85"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "85"]
+[WhiteElo "1978"]
+[BlackElo "2287"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 d3 Kd7 a3 Kc6 b4 f5 e3 f4 b5+ Kb6 f3 Bh3 Qe2 g5 Nd2 Bd7 Ra2 e5 Rb2 a5 c4 Be6 Ne4 Ra6 h3 Qd7 Nxg5 Nh6 Rb4 a4 Nf7 d5 
+
+[Event "Rated Blitz game"]
+[White "p86"]
+[Black "q86"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "86"]
+[WhiteElo "1606"]
+[BlackElo "1493"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 d6 e3 b6 d3 Kd7 Ne2 Nh6 b4 c6 c3 e5 Qd2 Rg8 g4 Kc7 f4 Qf6 Nd4 Nxg4 Nf5 Kd8 Qe2 Nxh2 Ra2 Qg5 Qc2 Qg3+ Kd1 exf4 Nh4 Ng4 exf4 Qg1 
+
+[Event "Rated Blitz game"]
+[White "p87"]
+[Black "q87"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "87"]
+[WhiteElo "2119"]
+[BlackElo "1557"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 c6 c3 d6 e3 a6 h4 Ra7 c4 f5 Nc3 f4 f3 g6 b4 Bd7 Na4 Nf6 Be2 Nh5 Qb3 Qa5 Kd1 Qf5 d4 c5 Bd2 e5 Qb2 Qf7 e4 b6 Bc3 g5 Nxb6 Bc6 Nc8 Ng7 Qc2 Rb7 g3 Nf5 dxc5 Qd7 a3 h6 Nh3 Ne3+ Kc1 Qc7 Qa2 Nf5 Qb3 dxc5 Nxg5 Ba4 Kb1 Ra7 Rc1 Bxb3 a4 Nd6 a5 Qg7 Ra2 Qe7 Rcc2 Ra8 Ka1 
+
+[Event "Rated Blitz game"]
+[White "p88"]
+[Black "q88"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "88"]
+[WhiteElo "1473"]
+[BlackElo "2088"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 a6 c3 d6 b3 b6 d4 Bg4 Qd3 b5 Qg6 Kd7 Kd2 f6 c4 bxc4 Qf7 a5 g3 Ra6 Bg2 f5 Qg6 Bf3 Qf7 c6 a4 Kc7 Qf6 Bh5 g4 Nd7 bxc4 Kb7 Bf3 h6 Ra3 Ne5 Ra1 Kc8 Kc2 Ra7 e4 Qe8 Ra2 Qf7 gxh5 Nxc4 exf5 Qg6 h4 Nb6 Bg5 e5 Bxh6 Qxf6 Bd1 Nd5 Be2 e4 Bxg7 Qxh4 Bd3 Rf7 Ra1 Nb6 Ba6+ 
+
+[Event "Rated Blitz game"]
+[White "p89"]
+[Black "q89"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "89"]
+[WhiteElo "1720"]
+[BlackElo "1538"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 a3 c5 d3 a6 c3 Ra7 h3 Qa5 Bh6 c4 Nf3 cxd3 Nbd2 Qc7 Rh2 Qc5 a4 Qe5 Bxg7 Qd6 e3 Qd4 Bh6 Nc6 Qb1 Bg7 Bxg7 Nf6 Ra3 Qe4 h4 Nd8 Bxd3 Qg6 Qa2 Ra8 Ne4 e5 Nfg5 Ng8 Nxf7 Qe6 Qa1 Nxf7 Bb5 b6 f3 Nfh6 Bf1 Ke7 Ng3 Kd6 Nf5+ Kc5 b4+ Kd5 Bxa6 Bb7 g4 Nf6 Rd2+ Kc6 Rd3 
+
+[Event "Rated Blitz game"]
+[White "p90"]
+[Black "q90"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "90"]
+[WhiteElo "2313"]
+[BlackElo "1674"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 c6 a3 d6 f3 d5 h4 Qc7 h5 h6 Qa4 b6 Qa6 Qd8 Qc4 Qd7 Qxc6 f6 d3 Kf7 Qc5 Qe8 e3 g6 Be2 e6 Qc6 Bb4 Kd1 e5 g4 Bf8 Bf1 Bxa3 Ke1 Bc5 Qxb6 a5 d4 Bd6 Qa6 
+
+[Event "Rated Blitz game"]
+[White "p91"]
+[Black "q91"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "91"]
+[WhiteElo "2217"]
+[BlackElo "1743"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 d3 b6 c3 d6 Kd2 Bh3 Ke3 c5 Kf4 Bd7 Nh3 Nf6 Bb2 Ng8 g4 Be6 c4 Qd7 Be5 b5 Ng1 Bd5 Nd2 Bc6 Nh3 Qc7 b4 f5 Qe1 g6 Kg5 cxb4 Bg3 Nd7 Ne4 Kd8 Bxd6 
+
+[Event "Rated Blitz game"]
+[White "p92"]
+[Black "q92"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "92"]
+[WhiteElo "1902"]
+[BlackElo "2002"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 c6 d3 c5 b3 a6 Nh3 h5 Nd2 g5 f4 h4 Nf3 e6 a4 d5 c4 Qd6 Nd4 Bh6 Rb1 Kf8 Nb5 Qe5 Be3 axb5 Kf2 Nc6 Bc1 Ke7 fxe5 bxc4 Kg1 Nf6 Qd2 cxb3 Qf4 Bg7 Rxb3 b6 Rb5 Ra7 g3 d4 Rxb6 Rh7 
+
+[Event "Rated Blitz game"]
+[White "p93"]
+[Black "q93"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "93"]
+[WhiteElo "2058"]
+[BlackElo "1614"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 b6 d3 c6 b3 c5 e4 e6 Kd2 Qe7 g3 Bb7 Bb2 h6 Nh3 Bxe4 Bc3 b5 a4 Rh7 dxe4 g5 Ba5 Rh8 Qe1 e5 Kc3 c4 Ra2 f5 f4 cxb3 
+
+[Event "Rated Blitz game"]
+[White "p94"]
+[Black "q94"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "94"]
+[WhiteElo "2205"]
+[BlackElo "1373"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 a3 d6 f3 d5 Kf2 b5 g4 c5 Kg2 Bb7 e3 Nc6 d4 a6 b3 Bc8 Ra2 h6 Nd2 Kd7 Qc2 g5 h3 Na5 Ne2 Nxb3 Nc4 Na5 Qg6 Nc6 e4 Rb8 e5 Kc7 h4 b4 Bf4 Nxe5 Qe6 fxe6 axb4 Bd7 Ra3 Rb6 
+
+[Event "Rated Blitz game"]
+[White "p95"]
+[Black "q95"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "95"]
+[WhiteElo "2251"]
+[BlackElo "1860"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 c6 c3 a6 e3 d6 Qh5 Qc7 h4 Kd8 Rh3 f5 Ne2 e5 g3 b5 Qg4 d5 Rh1 c5 Qb4 Qf7 d3 Qb7 Qc4 Qa7 f3 Nc6 Na3 Nh6 
+
+[Event "Rated Blitz game"]
+[White "p96"]
+[Black "q96"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "96"]
+[WhiteElo "1513"]
+[BlackElo "2186"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 b6 a3 a6 b3 b5 e3 Nf6 Qf3 Nd5 Ke2 c5 b4 f5 Qxd5 Qb6 Qxc5 a5 Qxb6 Bb7 g4 e6 Qc6 Ba6 d4 g6 Qd5 Ke7 f3 Bg7 Qd6+ Kd8 h4 Kc8 Rh3 Kd8 Rh1 h5 Qxe6 d5 Qf6+ Kd7 Bd2 Re8 Rh2 Rf8 Nh3 f4 Kd3 Rd8 g5 
+
+[Event "Rated Blitz game"]
+[White "p97"]
+[Black "q97"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "97"]
+[WhiteElo "1734"]
+[BlackElo "2069"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 a6 a3 b6 c3 a5 g3 Na6 Nh3 Bb7 Ra2 f6 d4 f5 Rg1 Nb8 Rb2 h6 Rg2 e5 dxe5 Bxa3 Qc2 Qf6 Qd1 g6 Nxa3 Bc8 f3 c6 e4 g5 Rbc2 Qf7 Be3 Bb7 Nxg5 Ra6 Qc1 hxg5 
+
+[Event "Rated Blitz game"]
+[White "p98"]
+[Black "q98"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "98"]
+[WhiteElo "1401"]
+[BlackElo "1293"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 d6 a3 d5 e3 b6 Nh3 d4 Be2 f6 exd4 Bg4 Bd3 Bd7 Ng1 Ba4 f4 Bc2 Kf1 e6 a4 Bxd1 Kf2 Be2 Ra2 Bxd3 g3 Bb5 Kg2 Qd5+ Nf3 Qb3 Rg1 Qa3 bxa3 a5 Ng5 Bxa4 Kf3 Na6 Kf2 h6 Rd1 Bc2 Bb2 
+
+[Event "Rated Blitz game"]
+[White "p99"]
+[Black "q99"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "99"]
+[WhiteElo "2310"]
+[BlackElo "2002"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 d6 a3 d5 f3 a6 Nh3 Nh6 Nc3 Qd6 g4 Qg3+ hxg3 b6 e3 c6 Nxd5 b5 Nc7+ Kd7 d4 c5 c3 c4 Ng5 e5 Bg2 Bb7 Nxf7 Bxf3 Nxh6 Kc8 Bh3 e4 Ng8 Bd6 Rb1 Nd7 Bf1 Nf6 Ne8 Nxg8 Kd2 Kb7 Rh5 Bxg4 bxc4 
+
+[Event "Rated Blitz game"]
+[White "p100"]
+[Black "q100"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "100"]
+[WhiteElo "1856"]
+[BlackElo "1682"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 a6 e3 d6 a3 a5 Qf3 Bf5 e4 Nc6 g3 Na7 c4 Qc8 Bg2 c6 Ke2 Qe6 Qg4 Qd5 Qf3 Kd7 exf5 g6 Qe4 Qxf5 a4 h6 Ra3 b5 g4 Qf6 Nh3 Qf3+ Qxf3 g5 Qc3 Ke8 Bxc6+ Kd8 Bb7 Rh7 Qb2 e6 Bc8 Be7 Kd1 Nxc8 axb5 Kc7 d3 f5 Ke1 Kd8 Nd2 Nf6 Ra4 Ke8 Kd1 Rf7 Qc2 fxg4 Nb1 
+
+[Event "Rated Blitz game"]
+[White "p101"]
+[Black "q101"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "101"]
+[WhiteElo "1255"]
+[BlackElo "2348"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 b3 d5 d3 a6 Bb2 Ra7 g4 e6 c4 Ra8 Qc2 Bb4+ Nc3 Qf6 h3 Kd8 Qd2 Qf5 Nxd5 e5 Nf3 Bd6 gxf5 Be6 Kd1 Nh6 Nb4 Bd5 Nxd5 Kd7 f6 Kc8 Qg5 Ng8 a4 c5 Ra2 Bc7 Bc1 Bd8 Nh4 Bxf6 Nf5 h5 Nxf6 a5 
+
+[Event "Rated Blitz game"]
+[White "p102"]
+[Black "q102"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "102"]
+[WhiteElo "1437"]
+[BlackElo "2299"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 e3 b6 Ke2 b5 a3 Nf6 Qa4 Nc6 Kd3 Ng4 Qe4 Kd7 Nh3 Nb4+ cxb4 c6 Qd5 Ke8 Ng1 Nf6 g4 h5 Qxf7+ Kxf7 e4 Qe8 Nc3 Ng8 Na4 
+
+[Event "Rated Blitz game"]
+[White "p103"]
+[Black "q103"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "103"]
+[WhiteElo "2171"]
+[BlackElo "2155"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 a3 d6 d3 a6 Kd2 Bf5 g3 e6 Kc3 Qh4 e3 Ne7 Bh3 Nd7 Bb2 h5 Ne2 Bg6 Qd2 Nc8 Re1 Qf6+ Nd4 Nc5 Ra2 Qf5 Re2 Qxf2 Kb4 Qg2 Bxe6 Rh7 Nf3 Bf5 Bc3 g6 Bxc8 Qxg3 Ka5 b5 Kb6 Qh4 Bxa6 g5 Qc1 Be7 e4 b4 Nfd2 Nxe4 Qb2 f6 Be5 Be6 Bg3 Qg4 Kc7 
+
+[Event "Rated Blitz game"]
+[White "p104"]
+[Black "q104"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "104"]
+[WhiteElo "1521"]
+[BlackElo "1387"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 c3 d6 f3 c5 g3 Nd7 e4 f5 Bc4 fxe4 Bd3 Qa5 c4 Ne5 a3 e6 a4 Ke7 Nh3 Bd7 Ba3 d5 Ng1 h6 Be2 Rc8 Ra2 b5 Qc1 Re8 Nh3 Rh7 Kd1 exf3 Bf1 Bc8 Bb2 Nxc4 d4 Qb4 Qxh6 bxa4 
+
+[Event "Rated Blitz game"]
+[White "p105"]
+[Black "q105"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "105"]
+[WhiteElo "2373"]
+[BlackElo "1602"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 b6 b3 c6 d3 a6 e3 b5 Kd2 Bb7 Nf3 d5 Ne5 h5 Ng4 f6 c4 b4 d4 Qd6 Qe2 dxc4 h3 Qxd4+ Kc2 Kd8 g3 Rh7 e4 Qc5 Bb2 e6 Rg1 Qg5 Qf3 Qd2+ Kxd2 a5 
+
+[Event "Rated Blitz game"]
+[White "p106"]
+[Black "q106"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "106"]
+[WhiteElo "1271"]
+[BlackElo "2297"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 a6 e3 c6 d3 b6 Qh5 Nh6 h3 Nf5 Kd2 b5 Qh6 Qb6 h4 Qc7 Qf6 Qd6 Qh6 a5 b4 Na6 Qe6 f6 Na3 Kd8 f3 axb4 Ke1 bxc3 Qxf5 Rg8 Qe4 Ra7 Be2 Ke8 Kf1 Qxd3 g3 b4 Qd4 Bb7 Qxc3 Qg6 Bd2 f5 Qd3 b3 Rh2 Nb8 Qd6 Kf7 Qe6+ Ke8 Qd5 Kd8 Nh3 Qf7 Bc3 h6 e4 f4 Nb5 Qxd5 Ng1 Qd6 Rh1 Qd5 Rh2 
+
+[Event "Rated Blitz game"]
+[White "p107"]
+[Black "q107"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "107"]
+[WhiteElo "1259"]
+[BlackElo "1939"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 d6 a3 d5 f3 b6 e3 Be6 Ra2 Na6 Qe2 Qd7 e4 d4 Qd1 f5 Qb3 Bc4 Be2 Qb5 Qxc4 Nb8 Ra1 e5 Qb4 Qc4 Qb5+ Kd8 f4 Na6 Qa5 Kc8 b3 b5 Bh5 Kb8 cxd4 Qxb3 fxe5 Nc5 Nc3 b4 dxc5 Kb7 Qxb4+ Ka6 Nd1 Qxd1+ Kxd1 Rb8 Qc3 Nf6 Bg4 h6 Qe3 Rb6 g3 fxe4 Qb3 Rh7 d3 g5 Bd2 Ng8 Qf7 Ne7 Qf2 Bg7 Be2 
+
+[Event "Rated Blitz game"]
+[White "p108"]
+[Black "q108"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "108"]
+[WhiteElo "2135"]
+[BlackElo "1393"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 b6 a3 a6 d3 d6 e3 g6 Qd2 Bb7 Be2 Nc6 c4 Nb8 Bd1 b5 Ra2 Bd5 g3 g5 cxb5 axb5 f4 gxf4 Bb3 e6 Ba4 Ra5 gxf4 Bf3 Nh3 Kd7 Qxa5 bxa4 Ng1 Ke7 Kf1 Be2+ Ke1 Kf6 Nf3 e5 Bd2 exf4 Qf5+ Kg7 Qa5 c6 Qh5 Bxf3 Qg4+ Qg5 Qc8 Qg4 Qxb8 Bxh1 Qd8 Be7 Qd7 Qxd7 e4 Bf3 Nc3 Qb7 d4 Bh1 Bc1 Kh6 
+
+[Event "Rated Blitz game"]
+[White "p109"]
+[Black "q109"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "109"]
+[WhiteElo "1881"]
+[BlackElo "1373"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 c6 a3 c5 e3 c4 e4 Nh6 Ke2 Qb6 b4 Qe3+ fxe3 Nc6 Qd2 Nxb4 Kf2 e5 a4 Na6 a5 b5 d4 g5 Bd3 Bd6 c3 f5 Ke1 Nc5 exf5 Ba6 dxc5 Rb8 Qd1 Ra8 Na3 e4 Bb1 Bb8 Bxe4 Kd8 c6 Kc7 Qa4 bxa4 Nb1 Bb7 Kf1 d5 Ra2 Rg8 Ba3 Rh8 Bxd5 Nf7 Bb4 Rd8 Nh3 Rd7 g4 
+
+[Event "Rated Blitz game"]
+[White "p110"]
+[Black "q110"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "110"]
+[WhiteElo "2219"]
+[BlackElo "2072"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 a6 e3 d6 Ke2 b6 Ke1 f5 Qe2 c5 f4 Be6 h3 Kf7 Kf2 c4 h4 Nh6 Qg4 Qc7 Qg6+ Kxg6 Nh3 Ng8 d3 a5 Ng1 Qc8 c3 Na6 Ke1 Qb7 Rh3 Kf7 Ke2 Nb8 Rf3 h6 d4 Qa6 Rg3 Nd7 Kd1 g5 Kd2 Qb7 hxg5 Re8 Kc2 hxg5 Rf3 Rh7 d5 
+
+[Event "Rated Blitz game"]
+[White "p111"]
+[Black "q111"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "111"]
+[WhiteElo "1662"]
+[BlackElo "1709"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 b6 d3 a6 e3 b5 h4 f6 g4 d6 c4 Kd7 Ra2 d5 Nh3 Nc6 d4 b4 h5 Na5 Qa4+ Ke6 Qxa5 Bb7 h6 Rc8 Qb6+ c6 Ng1 Qe8 c5 Rc7 Bb5 a5 Bxc6 Qg6 Qxc7 Qxg4 Bxb7 Qh5 Nf3 Qxh6 Qf4 b3 Nh4 Kd7 Qxf6 Qg5 
+
+[Event "Rated Blitz game"]
+[White "p112"]
+[Black "q112"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "112"]
+[WhiteElo "1267"]
+[BlackElo "2159"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 a6 e3 c6 d3 a5 b4 g5 Ba3 b6 d4 c5 Bd3 d5 Nh3 Nc6 Bf1 Rb8 Nxg5 Ba6 Rg1 Bg7 f4 Rc8 e4 Nh6 e5 Nb8 e6 Rc6 g3 Be2 bxc5 Rxe6 Nxh7 Re3 Qd2 e5 Bxe2 Qf6 dxe5 Qd8 Qc1 f6 Kf2 Nf7 Qb2 Rxe2+ Kf1 Rf8 c4 Qe7 c6 a4 Nd2 Rxd2 Qc2 Nxc6 Ke1 Re2+ Kd1 Nfxe5 
+
+[Event "Rated Blitz game"]
+[White "p113"]
+[Black "q113"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "113"]
+[WhiteElo "1529"]
+[BlackElo "1822"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 c6 Kd2 b6 a3 c5 g3 Qc7 Qe1 b5 f4 Ba6 b4 Nc6 Qf2 Ne5 c4 d5 Qg2 Qb7 Qf3 Nd7 Qh5 O-O-O Nh3 Nb8 Ra2 Nh6 Qf3 Rd6 d4 Ng8 Bg2 Rc6 Qd3 Nf6 
+
+[Event "Rated Blitz game"]
+[White "p114"]
+[Black "q114"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "114"]
+[WhiteElo "2022"]
+[BlackElo "1781"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 a6 e3 b6 c3 d6 g3 f6 d3 Nh6 f4 Nd7 f5 e6 Nf3 e5 Kd2 Nf7 Nh4 Ke7 Ke2 Ke8 c4 c5 Bh3 Ng5 Bg4 h5 d4 Nf3 
+
+[Event "Rated Blitz game"]
+[White "p115"]
+[Black "q115"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "115"]
+[WhiteElo "1278"]
+[BlackElo "2361"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 b6 d3 c6 e3 a6 Bd2 g6 Nc3 h6 Be2 Rh7 Bg4 b5 Nb1 Bb7 Bc1 d5 f4 Rh8 Be2 Qd6 f5 Qxh2 Bf1 b4 Qd2 f6 e4 Kd8 c3 Bc8 
+
+[Event "Rated Blitz game"]
+[White "p116"]
+[Black "q116"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "116"]
+[WhiteElo "2227"]
+[BlackElo "1958"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 b6 e3 a6 Ke2 c6 e4 h6 Ke3 d6 Bd3 h5 Kf4 Bf5 Ba3 Rh7 h3 Qd7 g4 e6 f3 Ke7 Ke3 hxg4 Qe1 gxh3 b4 a5 Nxh3 Qb7 Ba6 Rh8 e5 Bg6 Bc4 Qc8 Qg3 Bh5 Rg1 Qd7 Qg5+ Ke8 Qe7+ Nxe7 Kd4 Qa7 Kd3 Qd7 Ke2 Ra6 Bb3 Qb7 Kd1 Kd8 Rg3 Bxf3+ Kc1 Rh5 c3 Rh8 Nf2 Rh1+ Bd1 Rg1 exd6 Re1 dxe7+ Kc8 exf8=Q+ 
+
+[Event "Rated Blitz game"]
+[White "p117"]
+[Black "q117"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "117"]
+[WhiteElo "1921"]
+[BlackElo "1584"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 c3 c5 e3 a6 Bxa6 b6 Ne2 Bxa6 b3 Bxe2 a4 Qc8 f3 h5 c4 Na6 e4 e6 b4 h4 f4 cxb4 g3 Ra7 Qxe2 Bd6 Qg4 Nc5 Ke2 Qb7 Rd1 Nb3 Qf3 Bc5 Ba3 Rh6 Qh5 Ra6 Bb2 Qa8 Re1 Kf8 h3 Bf2 Bc1 Rg6 Qe5 hxg3 Qf5 Qc6 Rd1 Nf6 
+
+[Event "Rated Blitz game"]
+[White "p118"]
+[Black "q118"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "118"]
+[WhiteElo "1458"]
+[BlackElo "1662"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 a6 c3 d6 d3 Kd7 Bd2 c5 g3 d5 Be3 b5 a4 Ra7 Ra3 g5 a5 b4 Ra1 Qe8 Bc1 Ra8 Ra3 Kd8 cxb4 Ra7 Bf4 e6 h4 cxb4 Nf3 Nf6 Nc3 Ng8 Be5 bxa3 Rh2 gxh4 Ng1 Nc6 e3 Be7 Nb5 Ra8 Qg4 a2 Rxh4 Kd7 Rxh7 Nxe5 Qd1 Rb8 d4 Nf6 Kd2 
+
+[Event "Rated Blitz game"]
+[White "p119"]
+[Black "q119"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "119"]
+[WhiteElo "2375"]
+[BlackElo "1926"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 c6 b3 d6 e3 Kd7 Qf3 h6 Qd5 cxd5 Nh3 Ke6 Ng1 Kf5 Nf3 a6 Rg1 g6 Be2 Qc7 g3 g5 Bb2 Kg4 Ra2 f6 Ne5+ Kh3 Bf1+ Kxh2 Ng6 Qb6 Nxh8 Qa5 Bb5 h5 f4 Be6 Nc3 Qd8 a4 b6 Bc4 Qc7 Bc1 f5 Nf7 Bd7 Nb5 
+
+[Event "Rated Blitz game"]
+[White "p120"]
+[Black "q120"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "120"]
+[WhiteElo "1785"]
+[BlackElo "2153"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 d6 b3 d5 e3 d4 f3 Bg4 Ne2 b5 fxg4 Nf6 Nxd4 g6 a4 Nxg4 Ra3 Nd7 Bb2 Nde5 Bc1 Nf2 axb5 Kd7 Rg1 Nc4 Ra6 Nxd2 Nc6 Qb8 e4 Qb6 c4 Qxb5 Ra5 Bh6 h4 Kxc6 c5 Qxb3 
+
+[Event "Rated Blitz game"]
+[White "p121"]
+[Black "q121"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "121"]
+[WhiteElo "2178"]
+[BlackElo "1718"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 a6 c3 b6 e3 b5 Nf3 c6 c4 h6 Nh4 e5 e4 Qb6 f4 Qf2+ Kxf2 Bb4 Nc3 Rh7 Qd2 Ra7 Ke2 Rc7 Kf2 Nf6 Nf5 c5 Qe2 Nd5 Be3 Nxe3 Rg1 f6 Qg4 Rc6 b3 d5 Re1 Rc7 Ra1 Rf7 Rc1 Kd8 d4 Nd1+ Kg3 Be6 Na4 bxc4 Qf3 Re7 Kh4 g6 a3 Rhg7 Nxg7 Nc6 Ne8 Nb8 
+
+[Event "Rated Blitz game"]
+[White "p122"]
+[Black "q122"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "122"]
+[WhiteElo "1951"]
+[BlackElo "1429"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 b6 a3 b5 d3 b4 h3 h5 Qa4 a5 Qc6 g5 Kd1 Ra7 Bxg5 f5 Qxc7 Bb7 e4 Bh6 e5 Ra8 Bd2 a4 g4 Be4 g5 Nf6 c4 Bf3+ Be2 Qxc7 Ke1 Kf8 exf6 Ra5 Bxb4 Qe5 c5 f4 c6 Qd6 h4 exf6 c7 f5 c8=R+ Kf7 Rc5 Bg4 Rh2 Rc8 Rc7 Rg8 Rxd7+ 
+
+[Event "Rated Blitz game"]
+[White "p123"]
+[Black "q123"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "123"]
+[WhiteElo "1975"]
+[BlackElo "2117"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 b6 b3 d6 e3 a6 Bc4 e6 d3 d5 b4 Nf6 Bb3 c6 Bb2 Bd6 Qh5 Bd7 e4 O-O Qh3 Bf4 Bc1 Qe8 Na3 h5 Qf3 g6 Rb1 a5 Kd1 Kh8 Ba4 Nh7 Nc2 Ra6 Ne3 Ng5 Bb5 Be5 Rb3 Bd6 Ra3 cxb5 Ra4 Ra7 Nh3 Bxh2 Qf6+ Kh7 g4 Nxh3 exd5 Ng5 Nf1 Nh3 Qxe6 Rh8 Qxe8 f6 
+
+[Event "Rated Blitz game"]
+[White "p124"]
+[Black "q124"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "124"]
+[WhiteElo "1559"]
+[BlackElo "1444"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 e3 b6 a3 a6 h4 d6 Qf3 g6 c4 Bg7 Qe2 Be6 Rh3 Bd5 Qd3 h5 Qxg6 e5 f4 Ne7 g3 c5 d3 Qc8 Bd2 Bh6 Be2 Bf8 b4 Qxh3 Bf3 Qg4 Kf2 Bb7 Qf5 cxb4 Bd5 Qg5 Bg2 Rg8 hxg5 Nec6 Bxc6+ Kd8 Qf6+ Kc7 Bc1 e4 Bd7 Ra7 Qe6 Be7 Qe5 Rh8 Ne2 Ra8 Kg1 Bc8 Be8 Bh3 Nbc3 dxe5 
+
+[Event "Rated Blitz game"]
+[White "p125"]
+[Black "q125"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "125"]
+[WhiteElo "1422"]
+[BlackElo "2333"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 b3 c5 e3 c4 Na3 f6 b4 a5 Qh5+ g6 c3 Nc6 h4 Qb6 Be2 Qxe3 Nc2 axb4 Nh3 Nd4 Qa5 Ra6 Qb6 Qg3 Nxb4 g5 Rb1 Nxe2 Nc2 Qxh4 Bd2 Ng1 Rh2 g4 Ng5 Nf3+ Nxf3 Qh5 Bh6 Qc5 Kf1 Qb5 Ke1 d6 Rc1 Qc6 Qxb7 Ra4 Qxc8+ Kf7 
+
+[Event "Rated Blitz game"]
+[White "p126"]
+[Black "q126"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "126"]
+[WhiteElo "2222"]
+[BlackElo "1845"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 c6 d3 c5 Kd2 b6 h4 h5 a4 d5 Ke1 Bb7 Kd2 Rh6 c3 f5 Rh3 Kf7 Ra3 Nd7 Rh2 Rh7 Qe1 Qc8 e4 g6 f3 Ndf6 Kd1 a6 Be3 Ng4 Bf4 fxe4 g3 Ne3+ Ke2 Bg7 Bg2 Qg4 Rh1 Nf1 Rh2 Be5 Ra2 exf3+ Nxf3 Qg5 Bh1 Nf6 Rf2 Bd4 Ra3 Bc6 Rg2 Qxf4 Kd1 Qc7 Ng1 a5 Qf2 Nh2 Nh3 Bb7 
+
+[Event "Rated Blitz game"]
+[White "p127"]
+[Black "q127"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "127"]
+[WhiteElo "1678"]
+[BlackElo "2385"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 d6 e3 d5 d3 Kd7 f3 g5 g3 Ke6 d4 Bg7 Ra2 Kf5 Nc3 b6 Na4 c5 c4 Be5 dxe5 Ba6 Qe2 h6 Nxc5 h5 b3 Qc8 e6 f6 b4 dxc4 
+
+[Event "Rated Blitz game"]
+[White "p128"]
+[Black "q128"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "128"]
+[WhiteElo "1269"]
+[BlackElo "2000"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 a6 b3 c6 c3 a5 h4 Nf6 Rh2 Ng8 e3 f5 Ba3 e6 Qh5+ g6 Rh1 Ne7 Be2 Ra6 Bb2 Ng8 Qh6 a4 Bg4 Qf6 Ba3 f4 Bf5 fxe3 g4 g5 Qxf8+ Qxf8 Bb2 b5 Ne2 Ra7 Bxe6 Qe7 Bf7+ Kf8 f4 Ra5 hxg5 Ra6 Bd5 Qxg5 Nc1 Ra7 a3 h5 Be6 Qh4+ Ke2 d6 f5 Ba6 c4 Qf6 Rd1 Nd7 Bd5 Rb7 Bxc6 Kg7 Bg2 
+
+[Event "Rated Blitz game"]
+[White "p129"]
+[Black "q129"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "129"]
+[WhiteElo "1497"]
+[BlackElo "1917"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 a5 a3 d6 Nc3 f6 Ne4 Bh3 g4 g5 f3 Nh6 b4 Ra7 b5 Nf5 Ke1 Ne3 Kd2 Bxf1 Nxd6+ exd6 d4 Nd7 Ra2 Nf5 b6 Nh4 h3 Bg2 a4 c5 Rb2 Kf7 Rb5 f5 e3 Qc8 dxc5 Bg7 Rb4 Rg8 Re4 Kf8 c3 Qb8 Re5 Rh8 Ba3 Kf7 Kd3 Nf6 Bb2 Ne4 Ke2 d5 Rxe4 Ra8 Kd2 Bxc3+ Ke2 f4 Re6 
+
+[Event "Rated Blitz game"]
+[White "p130"]
+[Black "q130"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "130"]
+[WhiteElo "1723"]
+[BlackElo "1424"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 c3 c5 b3 a6 Bh6 Qa5 Nh3 b5 g3 Nf6 Nf4 Bb7 a4 g5 d4 Rg8 Rg1 Ng4 Qc2 Bc6 h3 Ra7 Na3 Kd8 d5 Rg7 Rb1 Qc7 Nxb5 f6 Na3 Rf7 Rg2 Ke8 Nb5 axb5 b4 
+
+[Event "Rated Blitz game"]
+[White "p131"]
+[Black "q131"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "131"]
+[WhiteElo "1627"]
+[BlackElo "2196"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 d6 e3 b6 b3 Kd7 f3 Ba6 Bb5+ Ke6 Ba4 Bc4 d3 Qd7 Bxd7+ Kd5 g3 f6 Bd2 b5 b4 a6 Ke2 e6 Bc3 f5 Kf1 Nh6 e4+ fxe4 h3 Ng8 Qe2 Bb3 Rh2 Be7 Bc8 Bf8 cxb3 h5 Qe3 Ra7 
+
+[Event "Rated Blitz game"]
+[White "p132"]
+[Black "q132"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "132"]
+[WhiteElo "1335"]
+[BlackElo "1250"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 a3 c5 b3 c4 g3 h6 Nc3 Qa5 bxc4 Nf6 d4 b6 d5 g5 Bh3 e5 Nf3 Bxa3 Nxg5 Rg8 d6 Bxc1 Nh7 b5 g4 Kd8 g5 Re8 Qd5 Rf8 O-O Qa4 Nxa4 Bb2 c3 Na6 Rfd1 Nxh7 cxb5 Rb8 b6 Ra8 Be6 fxe6 Qd3 Nb4 Qf3 h5 Re1 h4 g6 Rf4 Qg4 Na2 Qg3 Ba3 Nb2 Bc5 e3 Bd4 
+
+[Event "Rated Blitz game"]
+[White "p133"]
+[Black "q133"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "133"]
+[WhiteElo "2348"]
+[BlackElo "1998"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 c6 c3 d6 a3 a6 Nf3 Nf6 h3 Ne4 c4 h6 Ng5 Nc5 Ra2 Rh7 e4 Bxh3 Qc2 Qc8 Rg1 Bg4 d3 f6 Qb2 a5 Qd4 Ra7 Rh1 Ncd7 Re2 h5 Qxf6 Nb6 Qxf8+ Kxf8 Rxh5 e5 f3 Kg8 Rh4 Bh3 Rb2 Ra6 Rf2 Qc7 a4 N6d7 Ba3 c5 Nd2 g6 Rxh7 b5 Re7 
+
+[Event "Rated Blitz game"]
+[White "p134"]
+[Black "q134"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "134"]
+[WhiteElo "1248"]
+[BlackElo "2046"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 c6 c3 c5 b3 a6 g4 d5 d4 h6 Qd2 Ra7 Ra2 Qd6 Qxh6 Qxh2 Nd2 a5 Ne4 Nf6 Qg6 a4 c4 Ra8 Rc2 Nfd7 Bf4 Qh3 Bg2 Nc6 Kd1 Nd8 Nxh3 fxg6 bxa4 g5 Rg1 dxe4 Nxg5 Rh6 Nh3 b6 Bd2 g6 dxc5 Nb7 Ra2 Ra5 Rc2 g5 Bc3 Rxa4 Bxe4 Nd6 cxb6 Kd8 Re1 Nf5 Ra2 Rf6 
+
+[Event "Rated Blitz game"]
+[White "p135"]
+[Black "q135"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "135"]
+[WhiteElo "2107"]
+[BlackElo "2313"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 a6 d3 b6 e3 d6 f4 g5 c3 Bg7 b4 Be5 c4 Bf5 a4 Bg6 h3 g4 Ra2 Bd4 Rf2 d5 Bb2 Bf5 Be2 h5 Kf1 Bd7 Rh2 Nf6 Ke1 e6 Nc3 h4 Nb1 c6 Nc3 O-O c5 Qe7 Nf3 Re8 Qb3 Ne4 Qa2 Bg7 Bf1 Bc8 b5 Qd7 Ne5 Re7 Ne2 bxc5 g3 Nxf2 Nxd7 
+
+[Event "Rated Blitz game"]
+[White "p136"]
+[Black "q136"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "136"]
+[WhiteElo "1366"]
+[BlackElo "2249"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 c6 c3 a6 Kd2 d6 Qe1 c5 b4 Nh6 h4 Be6 g4 Nf5 Kc2 Nxh4 a4 Qa5 Qd2 Qc7 f3 Qd7 Ra2 d5 e3 Qxa4+ Kb2 Qc2+ Ka1 Qxc3+ Nxc3 d4 bxc5 Bd5 Nce2 Nf5 Nc3 Nd6 Rh6 Rg8 Nb1 g5 Rh1 Bxa2 Qd1 Bg7 Nh3 Kd8 Qa4 Bh6 Qd1 Nd7 Kb2 Rf8 Qb3 dxe3 Nf4 Bxb1 
+
+[Event "Rated Blitz game"]
+[White "p137"]
+[Black "q137"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "137"]
+[WhiteElo "1242"]
+[BlackElo "1750"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 c6 c3 d6 b3 a6 Bh6 gxh6 Nd2 Ra7 h4 h5 Ndf3 Be6 a3 h6 e3 Bd7 Qb1 Qc8 Ra2 Be6 Be2 Kd8 Rh2 Bxb3 Qc2 b6 Qc1 Rb7 Rh1 Qe6 Rb2 Qd5 a4 e5 Bf1 Rc7 Qc2 Nf6 Ng5 Nh7 Rh3 a5 Qd1 Rg8 Ra2 f5 d4 Rxg5 Ba6 Qf7 Qc1 Rg8 Bc8 Bd1 Nf3 
+
+[Event "Rated Blitz game"]
+[White "p138"]
+[Black "q138"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "138"]
+[WhiteElo "1491"]
+[BlackElo "1871"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 c6 Kd2 d6 a3 d5 c4 dxc4 Nf3 Bg4 Ng1 Bh3 b3 Qb6 Nxh3 h6 e3 cxd3 Qf3 a6 Qxc6+ Kd8 Qe6 Qxe6 f3 Nf6 g4 Ng8 e4 f6 b4 Qc6 Ke1 g5 Ng1 f5 Bg2 
+
+[Event "Rated Blitz game"]
+[White "p139"]
+[Black "q139"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "139"]
+[WhiteElo "1885"]
+[BlackElo "1714"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 c6 d3 d6 c3 d5 Kd2 g5 g3 Bg7 h3 Qb6 Bb2 Be6 Kc1 Bxh3 Kd2 Na6 Bc1 h5 b4 Qxb4 Rxh3 Qb2+ Qc2 Qxc3+ Qxc3 Bf8 Qc5 Nh6 Rh1 f5 Rxh5 e5 g4 d4 Na3 Rg8 Rh3 Bxc5 Kd1 Kf8 Bg2 Re8 Bf4 Bb6 Rh4 
+
+[Event "Rated Blitz game"]
+[White "p140"]
+[Black "q140"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "140"]
+[WhiteElo "2384"]
+[BlackElo "2214"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 d6 c3 b6 d3 a6 c4 g6 c5 Bg7 a4 bxc5 Qc2 e6 Bh6 f6 g4 Kf7 d4 Qe8 e3 Nd7 Qc1 Ne5 Kd1 Ne7 Na3 d5 Qxc5 g5 Nf3 Kg8 Bxg5 Bf8 Qc2 Ra7 Bb5 c6 Qg6+ N7xg6 Ng1 f5 Bd3 Bb4 Nc2 Kf8 Be2 h5 Bb5 Kg7 Rb1 Qg8 Bd3 
+
+[Event "Rated Blitz game"]
+[White "p141"]
+[Black "q141"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "141"]
+[WhiteElo "1477"]
+[BlackElo "1870"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 b6 b3 d6 f3 b5 h4 c6 c4 Bf5 Bb2 Bh3 f4 d5 Bf6 Qd7 Bc3 h6 Kf2 g5 Ke1 h5 cxd5 Qg4 gxh3 Qc8 a4 Kd7 Ba5 Qc7 axb5 Ke8 Ra2 Qxa5 Na3 Na6 bxa6 g4 d6 f5 Rh2 Qc7 d4 Qc8 Qc2 Qxa6 Kf2 Qxa3 Qc3 Nf6 Qa5 Qxd6 d5 c5 Qc7 Qa6 Qb7 Qd3 Ke1 Rc8 
+
+[Event "Rated Blitz game"]
+[White "p142"]
+[Black "q142"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "142"]
+[WhiteElo "2202"]
+[BlackElo "1903"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 b6 d3 c6 Kd2 d6 Bb2 Bd7 g3 g6 Bh3 Bg4 Ba3 Bf5 e4 Bd7 Nf3 Bg4 b4 Kd7 d4 h6 Bxg4+ Ke8 Ke3 Nd7 Nc3 e6 Bf5 Qb8 d5 Qc8 g4 Qa6 Re1 Qf1 Nb1 cxd5 Kf4 Ndf6 Ng1 Qa6 Qc1 Rd8 b5 Qb7 Re3 
+
+[Event "Rated Blitz game"]
+[White "p143"]
+[Black "q143"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "143"]
+[WhiteElo "2275"]
+[BlackElo "1441"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 a6 b3 c6 a3 b6 Nf3 g5 Nh4 e6 b4 Nh6 e3 b5 Qa4 Bd6 d4 Nf5 g4 Ke7 Bd2 h5 Ke2 a5 gxh5 Qe8 bxa5 Ra7 Ng2 Rh7 c4 Kd8 Qb4 Nxe3 Bc3 Nxg2 Rg1 g4 Be1 Qf8 Qc5 Qh8 Bb4 Rxh5 Kd3 Ra6 cxb5 Ne3 bxa6 f5 Qc3 Bg3 Kd2 Bd6 h3 Bc5 Kd3 
+
+[Event "Rated Blitz game"]
+[White "p144"]
+[Black "q144"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "144"]
+[WhiteElo "2011"]
+[BlackElo "2044"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 d6 b3 b6 c3 b5 a4 Ba6 Nf3 c6 Ra3 Nh6 Ra1 Bb7 Ba3 g5 Bb4 d5 e4 g4 Bxe7 Qd7 Bh4 Bc5 Rg1 Bd6 Rh1 f6 b4 Qf7 Qb3 a5 Ng5 axb4 d4 dxe4 Kd2 fxg5 f3 Be7 Qe6 Nf5 Qc4 Qg6 
+
+[Event "Rated Blitz game"]
+[White "p145"]
+[Black "q145"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "145"]
+[WhiteElo "2095"]
+[BlackElo "1990"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 a3 b6 b3 d5 d3 Nc6 Be3 Nh6 Bd4 b5 Bc5 Bb7 h3 d4 Nd2 e6 Ngf3 Qh4 Qb1 Ne5 Qc2 Qxh3 Qb2 g6 Qa2 Nhg4 Bd6 f5 Kd1 Bc6 Bxf8 Qh6 Rb1 Rg8 Qa1 
+
+[Event "Rated Blitz game"]
+[White "p146"]
+[Black "q146"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "146"]
+[WhiteElo "2009"]
+[BlackElo "1594"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 b6 b3 b5 a3 b4 e3 d6 f3 h5 Bb5+ Qd7 Qc2 f5 h4 bxc3 Ba4 c6 Qe4 Qb7 Bb5 g5 Kf2 Qd7 Qc4 Qb7 d3 Bg7 Qxc6+ Bd7 Qxb7 f4 Qe4 Bxb5 g3 Rh7 Qb7 Bc4 hxg5 Bh6 Qb6 Bf7 g6 Bc4 Rh4 a6 Qc5 e5 Kf1 Be6 gxh7 Bc4 Qc6+ Kd8 Qc7+ Ke8 Qd8+ Kxd8 Nd2 
+
+[Event "Rated Blitz game"]
+[White "p147"]
+[Black "q147"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "147"]
+[WhiteElo "1312"]
+[BlackElo "1348"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 c6 d3 d6 b3 c5 a3 Nh6 Nf3 e6 Bg5 c4 h4 Nc6 Bxh6 Kd7 Rh3 d5 Bg5 Bd6 Qc1 Bh2 Kd2 d4 g3 f5 Ra2 Rf8 Rxh2 Nb8 Ne5+ Kd6 bxc4 Qd7 Kd1 Qb5 f3 Qxb1 Ng4 Qc2+ Kxc2 a6 c5+ 
+
+[Event "Rated Blitz game"]
+[White "p148"]
+[Black "q148"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "148"]
+[WhiteElo "1650"]
+[BlackElo "1965"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 b6 c3 c6 Kd2 c5 a3 b5 f3 d6 g3 Qa5 Qa4 Bf5 b4 Nf6 g4 Bg6 Qc2 Qa4 Qb3 Bxd3 h3 e6 f4 e5 Qc2 Bxe2 bxc5 Bd3 Ke1 e4 Qxa4 bxa4 Kd1 Kd8 cxd6 Ng8 Bb2 Bxb1 Bb5 e3 Ke2 Ba2 d7 Bxa3 Rf1 Bf8 Rc1 Nxd7 Bd3 f6 
+
+[Event "Rated Blitz game"]
+[White "p149"]
+[Black "q149"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "149"]
+[WhiteElo "2384"]
+[BlackElo "1902"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 c6 b3 c5 f3 d6 g4 g5 Kf2 Nd7 Ke1 c4 Bh3 a5 c3 b6 Kf2 e5 Ke3 Ba6 Ra2 Be7 Ra1 Bb5 Qc2 Ngf6 b4 Ne4 Qb2 a4 Bg2 Bf8 Ra2 Nf2 Qc2 Qe7 Qxh7 Rd8 Bf1 Qe6 Qc2 Qf6 Bg2 Rg8 Bf1 Qh6 Ra1 Rg7 Qe4 d5 Bh3 Rg6 Qd4 Re6 Bg2 Bd6 Qf4 Nb8 Bb2 Ne4 
+
+[Event "Rated Blitz game"]
+[White "p150"]
+[Black "q150"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "150"]
+[WhiteElo "1632"]
+[BlackElo "2183"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 d6 b3 b6 d3 a6 b4 Bf5 Bf4 c6 b5 g6 e3 g5 Ra2 e6 bxc6 Bg7 c7 d5 Bd6 h5 Qf3 Bxd3 c8=N Bh7 Bb4 h4 Bb5+ Nd7 c3 Bd3 g4 Bf6 Bc4 Nf8 Ra1 Qd7 Bb5 Rh7 Qf4 axb5 Ra2 Bd4 Qxf7+ Kxf7 c4 dxc4 Bxf8 c3 Be7 Qxe7 Nh3 Qd8 Rd2 Bf1 Rxf1 Rh6 Re2 Rh5 e4 Rxc8 Re3 Ne7 Nxg5+ Kg6 Nh7 Bc5 gxh5+ 
+
+[Event "Rated Blitz game"]
+[White "p151"]
+[Black "q151"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "151"]
+[WhiteElo "1769"]
+[BlackElo "1634"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 d3 d6 a3 c5 e3 Nd7 Qh5 Qc7 Kd2 Nb8 Qd1 Nd7 Nf3 b5 Ng1 b4 Qf3 a6 Qd5 Ra7 h3 Ne5 Qd4 Nxd3 e4 Qb7 g4 Kd8 Nf3 Nxc1 Ng5 h5 Qb2 Ke8 e5 Kd7 f3 Kd8 Rh2 Be6 Nh7 Qb8 Nxf8 Kc7 axb4 Qb5 c4 Kb7 Kc3 Bxg4 Kc2 Bc8 Nd7 Ra8 h4 dxe5 
+
+[Event "Rated Blitz game"]
+[White "p152"]
+[Black "q152"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "152"]
+[WhiteElo "1483"]
+[BlackElo "1967"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 a6 Kd2 b6 Kc3 b5 g4 a5 Kd4 f6 Bh3 Ra6 a3 f5 Bg2 Nh6 Bc6 Rxc6 h3 Rd6+ Ke3 Rxd3+ Kxd3 Rg8 Qf1 Kf7 e4 a4 exf5 Nxf5 Bf4 Ke8 Ne2 Ng3 Kd2 h6 Ng1 c5 Be5 Na6 Rh2 Qb6 Bd6 g6 Rh1 Rg7 b4 
+
+[Event "Rated Blitz game"]
+[White "p153"]
+[Black "q153"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "153"]
+[WhiteElo "1864"]
+[BlackElo "1765"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+b3 c6 a3 b6 d3 b5 Nf3 e5 Bg5 Bxa3 Bh6 Bd6 c3 Qb6 Bc1 Qxf2+ Kd2 Bb7 Nxe5 Qf4+ e3 Qh6 Ke1 Qf4 Ra5 Qh6 Nxf7 Qf4 g4 Na6 Rxb5 Rb8 h3 Qe4 Be2 cxb5 g5 Qf3 Qc2 Bf8 Nd8 Be4 
+
+[Event "Rated Blitz game"]
+[White "p154"]
+[Black "q154"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "154"]
+[WhiteElo "2372"]
+[BlackElo "1627"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 a6 d3 a5 e3 a4 h3 Ra5 Qe2 Nc6 Qd1 g6 Qd2 Rf5 Ke2 Nb8 Kd1 Nh6 c4 g5 Qe2 Ng4 b4 Rc5 Ke1 Re5 e4 Nf6 Rh2 Rd5 
+
+[Event "Rated Blitz game"]
+[White "p155"]
+[Black "q155"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "155"]
+[WhiteElo "1723"]
+[BlackElo "1327"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 c6 Ke1 c5 d4 f6 c3 g6 Qa4 cxd4 b4 h6 Nd2 dxc3 Ne4 Na6 Ng5 e5 N5f3 Qc7 Nh4 Qb8 Qb5 e4 Be3 Qxh2 Nh3 Qe5 Qc6 Ke7 Bxb6 Nb8 Nf3 d5 g3 h5 Nf4 a5 Ba7 d4 Nh2 f5 Qxc8 Qc5 Rg1 Nh6 Qb7+ Kf6 Qb6+ Kf7 Qxc5 h4 Qe7+ Bxe7 Nd3 Kf8 Bxd4 Ng8 Nf4 
+
+[Event "Rated Blitz game"]
+[White "p156"]
+[Black "q156"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "156"]
+[WhiteElo "1621"]
+[BlackElo "2120"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 b5 Kc3 a6 Nd2 d6 Qe1 b4+ Kd4 Nc6+ Kc4 f6 Nb3 g6 e4 h6 Nf3 Qd7 Be2 Ne5+ Kxb4 Qb5+ Ka3 d5 Qd2 Bg4 Rd1 g5 Bf1 Ng6 Qe3 Qb4+ Kxb4 Bh3 Nxg5 Bf5 f4 hxg5 Ka3 Bg7 Rd2 Be6 h3 c5 Qg1 Rc8 Na5 Bf8 Be2 f5 Kb3 Rc7 Qf2 g4 a4 Rd7 Rd1 c4+ Ka2 Rh4 Ka3 Kd8 Qg3 fxe4 hxg4 Nf6 
+
+[Event "Rated Blitz game"]
+[White "p157"]
+[Black "q157"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "157"]
+[WhiteElo "1480"]
+[BlackElo "1410"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 c3 a6 Kd2 a5 Qb3 f6 g4 h5 Bh3 a4 Qxb7 Qa5 d4 Ra6 Qxd7+ Kf7 Nf3 a3 g5 Rh6 b4 Nxd7 bxa5 Bb7 Ke1 f5 c4 Rh7 Ng1 Nc5 Nd2 Rb6 Bf1 Rb5 Nb1 Rxb1 
+
+[Event "Rated Blitz game"]
+[White "p158"]
+[Black "q158"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "158"]
+[WhiteElo "1534"]
+[BlackElo "1840"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 d6 c3 b6 b3 Kd7 g4 e5 Nf3 Kc6 e3 Ne7 Nh4 Bb7 Bg2+ Kb5 Qe2+ Kc5 Bh3 Nf5 Kf1 Qd7 b4+ Kc6 gxf5 g5 Nf3 h5 Nh4 e4 Bb2 Qe6 d4 b5 Kg2 Qxf5 c4 Qh7 Qxh5 Qxh5 a4 Qf3+ Nxf3 g4 Rg1 bxc4 Rh1 Rh5 Bxg4 f6 Ra2 Rg5 Rd1 Rh5 Ng5 Rh3 f3 Rh6 Rf1 a5 Bf5 
+
+[Event "Rated Blitz game"]
+[White "p159"]
+[Black "q159"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "159"]
+[WhiteElo "1521"]
+[BlackElo "1955"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 a6 a3 d6 d3 Kd7 g4 Nf6 h3 Ne8 Bg2 g6 Qd2 d5 e3 e5 Qb4 d4 f4 Nf6 exd4 b5 Qxb5+ axb5 Be3 Rxa3 Kd2 Na6 Nxa3 Nh5 Rd1 exd4 Re1 Ke6 Nxb5 h6 Rc1 Bb4+ Kd1 dxe3 Nd6 Ke7 gxh5 Bg4+ Bf3 g5 hxg4 Kxd6 Rh2 Qb8 Rd2 gxf4 Ne2 Qb5 Ng1 Ke5 Ke2 Qe8 d4+ Kf6 c3 Bd6 Ke1 
+
+[Event "Rated Blitz game"]
+[White "p160"]
+[Black "q160"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "160"]
+[WhiteElo "2396"]
+[BlackElo "1488"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+c3 d6 e3 b6 d3 Kd7 d4 d5 Be2 g5 Bf3 Qe8 b4 Nc6 Bh5 b5 h4 Ne5 g4 Ba6 f3 Nd3+ Qxd3 Nf6 Qf1 Qd8 Bxf7 Kd6 Qf2 Rb8 c4 Bc8 Bd2 Ne8 Bg8 Rb6 Rh3 Kc6 Ke2 Ng7 Qg3 e6 Be1 Bd6 Rh1 Nf5 Qe5 Ba6 h5 bxc4 Bd2 Qa8 Qe4 Qb8 Qf4 Kb7 Rh2 Ne7 Rg2 Rxg8 Bc3 
+
+[Event "Rated Blitz game"]
+[White "p161"]
+[Black "q161"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "161"]
+[WhiteElo "1303"]
+[BlackElo "1899"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 c6 Ke3 a6 f3 Nf6 Kd2 Rg8 Nh3 Ra7 b4 Qc7 d4 Rb7 Bb2 Qf4+ e3 Qd6 Bc4 Ra7 Ng1 h5 a3 g5 Be2 Rg6 g3 Qxd4+ Kc1 Qd5 
+
+[Event "Rated Blitz game"]
+[White "p162"]
+[Black "q162"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "162"]
+[WhiteElo "1775"]
+[BlackElo "1819"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 c6 c3 d6 f3 a6 Ra2 g6 c4 f6 e3 c5 d3 Qb6 h4 Bh3 Ne2 Bc8 Rh2 Bg4 Rh1 e6 b4 Bh5 Qb3 Qa7 Kf2 a5 Ke1 Bg7 Nd2 Na6 Qd1 b5 Rb2 Kf8 Nf4 Ne7 Ne4 Qb8 d4 Ke8 Rf2 f5 Qe2 Nc7 cxb5 e5 Rh3 cxb4 Rh1 Qb7 Qd3 Ra6 Ke2 exd4 Nxd6+ Kd7 
+
+[Event "Rated Blitz game"]
+[White "p163"]
+[Black "q163"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "163"]
+[WhiteElo "2197"]
+[BlackElo "2298"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 b5 Ke1 d6 Bd2 f6 h3 Bg4 c3 a6 Rh2 g6 f3 g5 Kf2 a5 g3 Nd7 Qc2 e6 Kg2 Nh6 Be1 Rg8 f4 Rh8 Kf2 Bf5 Qc1 gxf4 h4 Ra6 e4 b4 Qd2 c5 c4 Bg6 Kg2 
+
+[Event "Rated Blitz game"]
+[White "p164"]
+[Black "q164"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "164"]
+[WhiteElo "1509"]
+[BlackElo "2242"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 b6 d3 b5 a3 c6 Kd2 g5 Qa4 h6 g4 Nf6 b4 d5 Qxb5 d4 h4 Nd5 Rh3 Bd7 Qa6 gxh4 Qa4 a5 Re3 f6 Qxc6 axb4 axb4 h5 Qe6 Nxb4 Bb2 Qb6 Kd1 dxe3 Na3 Bg7 Qe4 Rf8 Qxa8 Qa6 Ra2 Qxa3 Bg2 e5 Qa6 Qb3+ Ke1 Rf7 Bc6 Qd1+ Kxd1 Rf8 Ba3 Kf7 Kc1 Be6 Bg2 Nd5 Kc2 Bd7 Qxf6+ Kxf6 c4 
+
+[Event "Rated Blitz game"]
+[White "p165"]
+[Black "q165"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "165"]
+[WhiteElo "1633"]
+[BlackElo "1401"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 d6 b3 d5 c3 d4 h3 Bxh3 gxh3 g5 Nd2 h5 Ndf3 b6 Kd2 Qd6 Nh4 f6 Ngf3 Qd7 Qc2 Nc6 a3 Rb8 Nh2 Na5 Kd1 Qd8 N4f3 Nxb3 Nh4 Qd6 cxd4 Bh6 f3 Kf7 e3 Qxh2 Qxh2 Ke8 Qb2 Nc5 Ng2 
+
+[Event "Rated Blitz game"]
+[White "p166"]
+[Black "q166"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "166"]
+[WhiteElo "1568"]
+[BlackElo "1545"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 c6 b3 b6 d3 b5 e4 Na6 c4 Rb8 Bb2 Rb7 Bc1 d5 Qh5 Nc5 cxb5 a6 h3 e6 Qf3 Qf6 Qe2 Qe7 e5 g6 g4 Qd8 a4 Rd7 Bb2 Nh6 g5 Rc7 Ra3 Ke7 b4 Nf5 Qe4 Bg7 a5 axb5 Be2 Re8 Qh4 Nd4 Qg3 Nf5 Qg4 f6 h4 Rg8 exf6+ Kf7 Kf1 Qf8 Qxf5 gxf5 Bd1 Bb7 a6 Ke8 Kg2 
+
+[Event "Rated Blitz game"]
+[White "p167"]
+[Black "q167"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "167"]
+[WhiteElo "1970"]
+[BlackElo "1915"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 b6 e3 b5 Ke2 d6 c4 Bh3 Kf3 f5 gxh3 bxc4 b4 f4 Ne2 c6 Qa4 a6 Qb3 Qd7 d4 fxe3 Bxe3 Qe6 Bh6 c5 Ra2 Qe3+ Qxe3 Nf6 Rc2 Ng4 Nec3 g6 Nd2 g5 Nb3 cxd4 Na2 e5 h4 Kd8 Nc5 Ke8 Nc3 Nc6 Qxe5+ Ne7 N3a4 Ne3 Qxd6 d3 
+
+[Event "Rated Blitz game"]
+[White "p168"]
+[Black "q168"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "168"]
+[WhiteElo "2338"]
+[BlackElo "1908"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+a3 c6 d3 b6 Kd2 c5 e4 f6 Ra2 Qc7 Kc3 Qd8 Kb3 Na6 a4 d5 Qe2 e6 c4 Nh6 cxd5 Bd7 Bg5 Nb8 Kc4 Bc8 Qd2 Bb7 Bh4 Bxd5+ Kc3 Kd7 Ra1 Ng4 a5 f5 Qe2 b5 Kc2 Bd6 Ra4 f4 a6 Rf8 Nc3 Rf6 Kb1 Kc6 
+
+[Event "Rated Blitz game"]
+[White "p169"]
+[Black "q169"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "169"]
+[WhiteElo "1542"]
+[BlackElo "2341"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 c6 b3 b6 d3 b5 g3 a6 e3 Qb6 h4 e6 Qd2 Ra7 Nh3 Bb7 d4 Be7 h5 Ba8 Be2 d5 Kd1 Kd7 Nc3 Nf6 Nxd5 Kd6 Ndf4 Qc5 Ra2 Ng4 Bb2 Qc3 Ng1 g5 Qe1 f6 Nd3 Rc8 Bxg4 Qb4 Qd2 Kd7 e4 Qc5 Qe1 Kd8 e5 Qc3 Nb4 Qxc2+ Nxc2 Bb4 Qd2 Rac7 Be2 Nd7 
+
+[Event "Rated Blitz game"]
+[White "p170"]
+[Black "q170"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "170"]
+[WhiteElo "1524"]
+[BlackElo "1243"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 d6 d3 b6 e3 b5 Nf3 f5 Nd4 Nh6 h3 Na6 b4 g5 a4 Bb7 Nb3 Qc8 a5 Rb8 Nc5 Nxb4 Be2 a6 Nb3 Rg8 Ra3 Nc6 N3d2 Rg7 Nc4 Kd8 d4 Qe6 Qa4 Qxc4 Qxb5 Ra8 f4 Na7 Rb3 Be4 Qb8+ Rxb8 
+
+[Event "Rated Blitz game"]
+[White "p171"]
+[Black "q171"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "171"]
+[WhiteElo "2026"]
+[BlackElo "1589"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 d6 a3 a6 c3 b6 e3 Bh3 Ke2 Qd7 d4 Qf5 Qd2 a5 b4 Kd8 Qd1 f6 Qa4 Ra6 g3 Qg5 c4 Qe5 d5 f5 Bxh3 Qb2+ Qc2 g5 c5 Bh6 Kd2 dxc5 e4 g4+ Kd3 Nc6 Bd2 axb4 Qc4 Ra8 Qa6 b5 Bc1 Nd4 f4 Nc2 Qg6 Bf8 Be3 Qe5 exf5 h6 Nd2 Rh7 Bd4 Kd7 Rc1 Ne3 Qxh6 
+
+[Event "Rated Blitz game"]
+[White "p172"]
+[Black "q172"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "172"]
+[WhiteElo "2082"]
+[BlackElo "1532"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 a6 d3 b6 c3 c6 Nf3 h6 Ne5 d6 Nd7 Nxd7 Rg1 Nc5 Ra2 Bb7 Bf4 Rc8 Nd2 g5 e3 f6 h4 f5 Qb1 Ba8 Qa1 Bg7 d4 Rb8 b3 gxf4 Ke2 Rc8 Nf3 e6 Rb2 Ke7 c4 d5 dxc5 Bf8 e4 h5 Ne5 Bh6 Rh1 fxe4 
+
+[Event "Rated Blitz game"]
+[White "p173"]
+[Black "q173"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "173"]
+[WhiteElo "1867"]
+[BlackElo "1910"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+c3 a6 e3 d6 a3 b6 f4 h6 Qh5 Nc6 Qa5 d5 d3 e6 Kf2 Nce7 Ke1 f6 h3 g6 g4 d4 b3 Ra7 g5 Ra8 e4 Nf5 Qc5 dxc3 Nd2 e5 Qa5 Bb4 Qxb6 Qd5 Qxc7 Qd4 Rb1 Ne3 Ne2 Qd6 Qh7 a5 Bg2 Qc5 
+
+[Event "Rated Blitz game"]
+[White "p174"]
+[Black "q174"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "174"]
+[WhiteElo "1985"]
+[BlackElo "2187"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 b6 c3 a6 b3 a5 h3 Bb7 Nf3 Ra6 d3 e6 c4 Nf6 Rg1 Bc8 Ra2 Ng4 c5 Ra8 Nh4 Nc6 hxg4 Nb4 axb4 e5 g3 bxc5 Nf5 cxb4 Rd2 Ba6 Rb2 Rb8 Rc2 Rb7 Bb2 Qb8 Ba3 Qa8 Rd2 f6 Rc2 Rb8 Rc5 Qd5 Rc2 Qb7 Ne7 e4 f3 g6 Bxb4 a4 Kf2 Kd8 Rg2 
+
+[Event "Rated Blitz game"]
+[White "p175"]
+[Black "q175"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "175"]
+[WhiteElo "1810"]
+[BlackElo "2059"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 b6 c3 c6 a3 c5 d4 Na6 b4 e6 Nf3 e5 Ng5 f5 Nd2 cxb4 f4 Rb8 Bb2 Qe7 Nb3 h5 Qd3 Nh6 Rc1 bxa3 Qxa6 Ng4 Qxa3 Rg8 Qd6 Rb7 Qg6+ Kd8 d5 Rc7 Qf7 Rc4 Na5 Bb7 h3 Rh8 Qxh5 Bxd5 Ne6+ Qxe6 Kd2 a6 Kd1 Nf2+ Kd2 Qg6 Kc2 Nd3 Qh4+ Qf6 Kd1 Nxf4 Rh2 Ng6 Kd2 
+
+[Event "Rated Blitz game"]
+[White "p176"]
+[Black "q176"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "176"]
+[WhiteElo "1765"]
+[BlackElo "1941"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 a6 c3 a5 Kd2 b6 Nh3 h6 d4 f6 Ng5 e6 h3 Ra7 Kc2 fxg5 Kb3 h5 Ka4 Qf6 Qe1 g6 d5 b5+ Kb3 Be7 Rg1 e5 a4 Na6 Be3 c6 Qd1 Bb4 g3 Qf7 Bb6 Qf3 Qe1 Qf5 Ra2 
+
+[Event "Rated Blitz game"]
+[White "p177"]
+[Black "q177"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "177"]
+[WhiteElo "1512"]
+[BlackElo "1486"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+b3 b6 d3 b5 c3 d6 Nf3 f6 Bf4 b4 Qc1 Nc6 Na3 f5 Qe3 a5 Rb1 Nf6 Nh4 bxa3 Ng6 Rb8 Ne5 e6 g4 Qe7 g5 Nh5 Nxc6 Qf7 Qe4 Kd7 Nb4 Ba6 Qd4 Rb6 Qxb6 h6 Rb2 Ke8 Qxc7 Nxf4 Qc8+ Bxc8 e4 Qh5 Nc6 
+
+[Event "Rated Blitz game"]
+[White "p178"]
+[Black "q178"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "178"]
+[WhiteElo "2242"]
+[BlackElo "1244"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 c6 a3 d6 e3 Kd7 Bb2 Kc7 Bc3 e6 d3 d5 Kd2 Bc5 Be2 f6 Bh5 Kb6 Kc1 d4 Nh3 Kb5 Ra2 dxc3 Bf7 Qf8 Rg1 Na6 f3 g5 Nxg5 Qe7 a4+ Ka5 Ra1 Bb4 Qf1 h5 Qf2 f5 h4 f4 Ra3 Rb8 Ra1 Qxf7 Ra2 Qf6 Rb2 Ba3 b4+ Nxb4 g3 Nh6 Nh7 b6 Nxf6 Ng8 Nh7 e5 Nxa3 Bf5 g4 fxe3 Ng5 Kxa4 d4 Kxa3 
+
+[Event "Rated Blitz game"]
+[White "p179"]
+[Black "q179"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "179"]
+[WhiteElo "2002"]
+[BlackElo "2335"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+c3 a6 d3 c6 Kd2 a5 Ke3 d6 Qd2 h6 Kf4 g6 a3 Qb6 f3 Bg4 e3 Bf5 g3 c5 Bg2 Qc7 Ne2 Nf6 c4 Bxd3 Qxd3 Kd8 Qd4 Qc8 Qxf6 Rh7 b3 Nd7 Nec3 
+
+[Event "Rated Blitz game"]
+[White "p180"]
+[Black "q180"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "180"]
+[WhiteElo "1459"]
+[BlackElo "2134"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+a3 c6 c3 d6 e3 Kd7 Ne2 f6 Qb3 h5 Qb4 Qa5 c4 h4 h3 a6 b3 e6 g4 c5 Kd1 Ne7 Bb2 Qxb4 Bd4 d5 axb4 Rh6 Nbc3 f5 Ra2 b6 g5 Kd8 Rg1 Nbc6 Bg2 dxc4 bxc4 cxb4 Bxb6+ Ke8 Nd5 Rh5 Bd8 Rh8 Ra3 e5 Nf6+ 
+
+[Event "Rated Blitz game"]
+[White "p181"]
+[Black "q181"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "181"]
+[WhiteElo "1908"]
+[BlackElo "2199"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 d6 e3 d5 d3 b6 f3 g6 a4 Bd7 f4 Bc6 e4 Bh6 Kf2 Bb5 Na3 a6 c4 Qd6 g4 Bd7 Nf3 Bxf4 exd5 h6 Ra2 Ra7 Kg2 Bxg4 Kg1 
+
+[Event "Rated Blitz game"]
+[White "p182"]
+[Black "q182"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "182"]
+[WhiteElo "1561"]
+[BlackElo "1301"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 c6 e3 a6 Ke2 d6 f4 f5 d4 b6 d5 Nh6 g3 Nd7 Qe1 e5 Bd2 Be7 dxc6 Nb8 Qc1 Kf8 e4 Ng4 Bg2 g5 Bh3 Kg8 Ke1 exf4 e5 b5 b4 Ra7 exd6 Rc7 gxf4 Kg7 Qc2 
+
+[Event "Rated Blitz game"]
+[White "p183"]
+[Black "q183"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "183"]
+[WhiteElo "1770"]
+[BlackElo "2090"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 a3 b6 b3 b5 f3 Qb6 h4 h6 Ra2 g5 Nc3 Qc7 Rh3 f5 Na4 Qd8 Nb2 Bb7 Qd2 h5 Nd1 c5 Rh1 Kf7 a4 Qc7 Kf2 Na6 b4 gxh4 e3 Nh6 Nb2 d5 e4 Rb8 Ne2 Qb6 f4 bxa4 exd5 e5 d6 Ra8 Ra1 Qb5 Rh2 Rb8 d4 e4 Kg1 Bd5 Ra3 Bb3 
+
+[Event "Rated Blitz game"]
+[White "p184"]
+[Black "q184"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "184"]
+[WhiteElo "2011"]
+[BlackElo "1741"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 d6 d3 d5 c3 Kd7 b4 Kd6 Bd2 Be6 g3 Nc6 e3 b5 h3 Kd7 g4 Rb8 g5 Nxb4 h4 h5 d4 a6 Qxh5 f5 Bd3 f4 Nh3 Kc8 Bh7 c6 g6 Bxh3 Qg5 f3 c4 Qc7 Qf5+ Bxf5 c5 
+
+[Event "Rated Blitz game"]
+[White "p185"]
+[Black "q185"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "185"]
+[WhiteElo "1724"]
+[BlackElo "1464"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 a3 a6 b3 d6 Be3 h5 Bf4 Nd7 h4 b6 Nh3 f6 c4 Bb7 Bxd6 c5 Be5 Bc6 Bb8 Bb5 a4 Nh6 Ng5 Nf7 Na3 Ra7 Rh3 fxg5 d4 Bc6 Rh1 Qc8 Rb1 Qxb8 a5 Qh2 f3 Nfe5 Ra1 Qxg2 Qb1 Bb7 e3 e6 Qc1 g4 Rg1 Qxg1 b4 cxb4 Qb2 Ke7 Qb1 Ra8 f4 g3 Ke2 Qf2+ Kd1 
+
+[Event "Rated Blitz game"]
+[White "p186"]
+[Black "q186"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "186"]
+[WhiteElo "1350"]
+[BlackElo "1869"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 b6 d3 d6 e3 d5 Ne2 b5 Nec3 Kd7 Ke2 b4 Rg1 g5 Nd2 a5 Bb2 Kc6 Qc1 e5 h4 h5 e4 gxh4 Qe1 Nf6 Kd1 Be6 Kc1 bxc3 g3 hxg3 d4 Nxe4 Ba6 
+
+[Event "Rated Blitz game"]
+[White "p187"]
+[Black "q187"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "187"]
+[WhiteElo "2074"]
+[BlackElo "1687"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+a3 a6 d3 c6 b3 a5 c4 Qc7 f4 Na6 Ra2 Nb4 Ra1 f6 Bd2 Qxf4 a4 Qe4 Bf4 d5 Bc7 Qxe2+ Nxe2 Nxd3+ Qxd3 f5 g4 dxc4 Nd4 f4 b4 c5 Qxc4 cxd4 Bh3 Bxg4 Qf1 axb4 Bxf4 d3 Kd2 O-O-O Qf2 
+
+[Event "Rated Blitz game"]
+[White "p188"]
+[Black "q188"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "188"]
+[WhiteElo "1771"]
+[BlackElo "1823"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 a6 c3 d6 f3 d5 f4 Bh3 f5 Qc8 Qc2 Qd7 Ra2 Qxf5 Qa4+ Nd7 e4 Qf6 Qd4 Nh6 Qxd5 a5 Nf3 O-O-O Nh4 Nc5 Qxd8+ Kxd8 Bc4 Qxh4+ Kd1 Nxe4 Bb5 c5 Rg1 Nf2+ Ke1 Qf6 Be8 Qf4 g3 
+
+[Event "Rated Blitz game"]
+[White "p189"]
+[Black "q189"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "189"]
+[WhiteElo "1632"]
+[BlackElo "1310"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+b3 a6 a3 a5 c3 c6 f3 Ra7 g4 h6 Bg2 Ra8 Kf1 d5 d4 Qc7 Bh3 Ra6 Bd2 Be6 Be3 Qxh2 Nd2 Bxg4 Bf4 Qxe2+ Kxe2 Ra7 Bf1 Bc8 Ra2 e5 Qa1 Bd6 Qb2 exf4 Kd3 Kd8 Qc1 Nf6 Ra1 b5 Rb1 Bb4 Qd1 Bf8 Nc4 Rb7 Rb2 h5 Kd2 Na6 Ne3 Ne4+ fxe4 h4 e5 Be6 Nf5 Rh7 Kc2 Rd7 Qh5 
+
+[Event "Rated Blitz game"]
+[White "p190"]
+[Black "q190"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "190"]
+[WhiteElo "2008"]
+[BlackElo "2048"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 d6 b3 d5 Kd2 b6 a3 e5 Bb2 Bxa3 h3 Qd7 e3 c6 Bc1 Qd6 Rxa3 Qf8 Ra6 Bxa6 c4 h5 Be2 Kd8 Bf3 Nf6 d4 Rg8 Bxh5 c5 Qe2 Ne8 dxe5 b5 Kc3 Rh8 Bb2 d4+ Kc2 f5 Qf1 Qf6 Bxe8 Qd6 Ba3 Qe7 Nd2 Qc7 e6 Qa5 f3 Kc8 e7 Rxe8 cxb5 Rd8 bxa6 Rd6 Kd3 dxe3+ Kc4 Kc7 Qe1 g5 Ne4 Qb6 Qb1 g4 
+
+[Event "Rated Blitz game"]
+[White "p191"]
+[Black "q191"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "191"]
+[WhiteElo "1393"]
+[BlackElo "1954"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+d3 c6 b3 c5 c3 d6 Qc2 e6 a3 Nf6 Kd2 Ne4+ Ke1 Qa5 Nd2 Nxf2 Qd1 f5 g3 g5 Kxf2 g4 Ndf3 Rg8 Ke1 Ke7 Nh3 Qb4 a4 Nc6 Nhg5 Nd8 h3 Kd7 d4 cxd4 Nxe6 Qb5 Nh2 h6 Rb1 b6 Kf2 Nf7 Bf4 Qxa4 Ra1 Nh8 Qd3 Nf7 Kg2 Rg7 Bxd6 Nxd6 Qf3 Qxb3 Nf4 Qxc3 Ra2 Re7 e3 d3 Qd5 Qc2+ Ne2 Qc6 Ra3 
+
+[Event "Rated Blitz game"]
+[White "p192"]
+[Black "q192"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "192"]
+[WhiteElo "1254"]
+[BlackElo "1654"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 d6 b3 d5 a3 a6 f4 c6 Bb2 e6 Bf6 Qa5+ Nd2 c5 Bb2 Qd8 Bc1 f5 a4 Qd7 a5 Qf7 e4 Qh5 Rb1 Ne7 Ne2 Ra7 exf5 Ng6 Rb2 Qxf5 Ra2 Ne7 Ra1 Bd7 Ra4 h5 Rc4 Qg4 Nf3 Rg8 h3 Qg6 c3 b5 Neg1 
+
+[Event "Rated Blitz game"]
+[White "p193"]
+[Black "q193"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "193"]
+[WhiteElo "1670"]
+[BlackElo "1938"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+a3 b6 e3 d6 b3 b5 a4 Nh6 Bxb5+ Nc6 Qh5 e5 Bc4 Qg5 a5 Ke7 c3 Nd8 Bf1 Ne6 Qg6 Nd8 f3 c6 Qf6+ Ke8 Na3 Rb8 Bd3 Qf4 Bf1 Qxf6 g3 Be6 Ra2 Qg6 Bb5 Bh3 Nb1 Qd3 f4 Nf5 Nf3 Ne7 Ba6 Bf5 Bc4 Be4 Bb5 Ne6 Ba6 g6 h3 Rc8 f5 Ng7 Rc2 d5 Na3 Bxf5 Bb5 Be6 Kd1 
+
+[Event "Rated Blitz game"]
+[White "p194"]
+[Black "q194"]
+[Result "1-0"]
+[Date "2026.01.01"]
+[UTCTime "194"]
+[WhiteElo "2130"]
+[BlackElo "2184"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+b3 d6 d3 Kd7 a3 d5 Bf4 Nc6 g4 Ne5 Qc1 a6 Bg5 Ke6 Ra2 Nxg4 e3 Rb8 Nh3 c6 Ng1 Kd6 h3 Nh2 Kd1 Kc5 Ke1 Bg4 Rxh2 f5 Qd1 g6 Qe2 Nf6 a4 e6 Rg2 Bxh3 a5 Qd6 Kd2 h5 Qf3 Rh6 Qxf5 Bg4 Kc1 Nd7 Qe4 Qc7 Bd8 Ra8 Qxe6 Qb6 Nf3 Qa7 Na3 Bxf3 Qxd5+ Kb4 Nb1 Bd1 Rg5 Be2 Qg8 c5 c3+ Kb5 
+
+[Event "Rated Blitz game"]
+[White "p195"]
+[Black "q195"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "195"]
+[WhiteElo "2149"]
+[BlackElo "1566"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 c6 a3 c5 b3 c4 Bg5 cxd3 e4 d2+ Bxd2 Qb6 c3 Nh6 Bd3 a6 h3 Rg8 Ra2 Qc5 h4 g5 Kf1 f6 Be2 Rg6 c4 Qb4 Rc2 Qxc4 Nh3 Bg7 bxc4 Ra7 Bf3 Ng4 Qe2 Kd8 Bxg5 Ra8 Bxf6 Ke8 Bxg7 Nh6 Rg1 Rxg2 Qd1 Nf5 Be2 Kd8 f4 
+
+[Event "Rated Blitz game"]
+[White "p196"]
+[Black "q196"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "196"]
+[WhiteElo "1515"]
+[BlackElo "1671"]
+[TimeControl "1800+0"]
+[ECO "B12"]
+
+d3 d6 a3 d5 b3 d4 Nf3 Qd5 Nbd2 Qd8 c3 Nf6 Nh4 c5 c4 Bd7 Ng6 e5 Ne7 e4 Ng8 Qa5 Rg1 Kd8 h4 Qb6 Ra2 Qc7 Nb1 g5 Nxf6 b6 Bf4 Qc8 Be3 Bh6 Nxh7 g4 Nf6 g3 
+
+[Event "Rated Blitz game"]
+[White "p197"]
+[Black "q197"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "197"]
+[WhiteElo "2071"]
+[BlackElo "1645"]
+[TimeControl "180+0"]
+[ECO "B12"]
+
+d3 c6 Kd2 d6 Kc3 Kd7 a4 Qb6 f4 Qa6 Qd2 Qa5+ Kc4 Nh6 f5 g6 g4 a6 Bh3 Rg8 Qg5 Qb4+ Kxb4 Ke8 Bf4 e6 Bd2 Ra7 Bc3 Ra8 e4 gxf5 Ra3 e5 Qg7 f6 Qe7+ Kxe7 Ra2 f4 Kb3 Rg6 Be1 Be6+ Ka3 b6 Ba5 Ng8 g5 d5 gxf6+ Rxf6 Ne2 Bf5 Nd2 Rf7 Kb3 c5 
+
+[Event "Rated Blitz game"]
+[White "p198"]
+[Black "q198"]
+[Result "0-1"]
+[Date "2026.01.01"]
+[UTCTime "198"]
+[WhiteElo "2073"]
+[BlackElo "2064"]
+[TimeControl "600+0"]
+[ECO "B12"]
+
+d3 b6 Kd2 b5 Ke3 b4 Nd2 h6 f4 Ba6 Qe1 b3 Qg3 c6 Qxg7 d5 Nh3 Qc8 Qc3 Bb5 a3 Bxd3 Rg1 Qa6 a4 Qb6+ Qc5 f5 Rb1 Bc4 g3 e5 Rh1 Qa5 Ng1 Qb4 Bg2 Qb6 Nxc4 e4 Bd2 a5 Ra1 Ne7 
+
+[Event "Rated Blitz game"]
+[White "p199"]
+[Black "q199"]
+[Result "1/2-1/2"]
+[Date "2026.01.01"]
+[UTCTime "199"]
+[WhiteElo "1921"]
+[BlackElo "1636"]
+[TimeControl "60+0"]
+[ECO "B12"]
+
+c3 d6 a3 b6 b3 a6 Ra2 Bh3 g4 Ra7 f3 Bxg4 Rb2 Nd7 c4 Qa8 b4 Qxf3 Bg2 g6 d4 h6 Nh3 Qb7 Ng5 Ngf6 Qa4 Bf3 Rd2 c6 exf3 h5 Nxf7 e6 Nxd6+ Bxd6 Rb2 Kd8 Rf1 b5 Ke2 Kc8 Kd3 Rh6 Kc2 bxa4 h4 Be5 Bh1 Qb8 Nc3 Nc5 d5 Nfd7 Re1 Bg7 Bg2 Kd8 Re4 Bf6 Kd2 
+

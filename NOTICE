@@ -1,0 +1,10 @@
+ChessAna
+Copyright 2026 Kijanggoreng (https://github.com/Kijanggoreng)
+
+This product includes software and data developed by others. See
+THIRD_PARTY_NOTICES.md for the full list and license texts in LICENSES/.
+
+  - Stockfish chess engine (GPL-3.0), used as a separate program. https://stockfishchess.org
+  - Lichess opening names and open game database (CC0-1.0). https://lichess.org
+  - chess-library by Disservin (MIT). https://github.com/Disservin/chess-library
+  - "Classic" chess piece set by Colin M.L. Burnett (BSD-3-Clause option).
