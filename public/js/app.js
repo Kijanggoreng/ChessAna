@@ -457,7 +457,7 @@ function startPractice(pos,color){
   async function apply(u){
     const j=await api({action:'step',fen:pos_().fen,move:u});if(practice!==P)return false;
     P.moves.push(j.move);P.positions.push(j.pos);P.hint=null;Sound.forMove(j.move.san,null,j.pos.over);
-    if(j.pos.over)P.draw=j.pos.over!=='mate';P.done=t(P.draw?'over.draw':j.pos.fen.split(' ')[1]===P.color?'pr.iwin':'pr.youwin');
+    if(j.pos.over){P.draw=j.pos.over!=='mate';P.done=t(P.draw?'over.draw':j.pos.fen.split(' ')[1]===P.color?'pr.iwin':'pr.youwin')}
     return true;
   }
   async function reply(){
