@@ -44,13 +44,14 @@ case 'dl_status':
 case 'dl_start':
   if (!is_executable($C['bin'])) fail('E_NOTBUILT');
   foreach (($r['params']['source'] ?? '') === 'lichess_month' ? ['curl','zstd'] : ['curl'] as $b) if (!trim((string)shell_exec("command -v $b"))) fail('E_NOTOOL|'.$b);
-  $lock = fopen("$data/jobs/lock", 'c'); if (!flock($lock, LOCK_EX | LOCK_NB)) fail('E_BUSY');
+  // best-effort only: flock() fails on Android shared storage (/sdcard), and the PID check below is what really stops a second job
+  $lock = @fopen("$data/jobs/lock", 'c'); if ($lock) @flock($lock, LOCK_EX | LOCK_NB);
   $jf = "$data/jobs/job.json"; $old = is_file($jf) ? json_decode(file_get_contents($jf), true) : null;
   if ($old && ($old['state'] ?? '') === 'running' && isset($old['pid']) && function_exists('posix_kill') && @posix_kill((int)$old['pid'], 0)) fail('E_BUSY');
   foreach (['cancel','progress.json'] as $f) @unlink("$data/jobs/$f");
   $p = (array)($r['params'] ?? []);
   file_put_contents($jf, json_encode(['state'=>'starting', 'started'=>time(), 'params'=>$p]));
-  exec('nohup nice -n 10 '.escapeshellarg(PHP_BINARY ?: 'php').' '.escapeshellarg(__DIR__.'/../tools/download.php').' '.escapeshellarg($jf).' >/dev/null 2>&1 &');
+  exec('nohup nice -n 10 '.escapeshellarg(PHP_BINARY ?: 'php').' '.escapeshellarg(__DIR__.'/../download.php').' '.escapeshellarg($jf).' >/dev/null 2>&1 &');
   $out = ['ok'=>true]; break;
 case 'dl_cancel': file_put_contents("$data/jobs/cancel", '1'); $out = ['ok'=>true]; break;
 case 'db_clear':
@@ -90,6 +91,12 @@ case 'openings':
     $x = explode("\t", $l); if ($n && count($x) === 3) $list[] = $x;
   }
   $out = ['ok'=>true, 'list'=>$list]; break;
+
+// license texts for the About screen: a fixed list, never a path from the request
+case 'legal':
+  $files = array_merge(['LICENSE', 'NOTICE', 'THIRD_PARTY_NOTICES.md'], array_map(fn($f) => 'LICENSES/'.basename($f), glob(__DIR__.'/../LICENSES/*') ?: []));
+  $name = (string)($r['file'] ?? '');
+  $out = ['ok'=>true, 'files'=>$files, 'text'=>in_array($name, $files, true) ? (string)file_get_contents(__DIR__.'/../'.$name) : '']; break;
 
 case 'saved': $out = ['ok'=>true, 'list'=>$saved()]; break;
 case 'save':

@@ -9,7 +9,6 @@ The explorer answers "has this position been played, and how did it go?" from a 
 
     chessana import games.pgn db=data/db min_elo=1800 speeds=blitz,rapid limit=50000
 
-**Script:** `bash tools/get-database.sh 2015-01 1800 100000` streams a Lichess month with the same importer.
 
 Options for `import`: `min_elo`, `max_elo`, `speeds` (bullet, blitz, rapid, classical, daily), `eco` (prefix such as `B1`), `rated=1`, `plies` (default 40), `limit`, `max_mb`.
 

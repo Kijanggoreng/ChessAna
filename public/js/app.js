@@ -283,7 +283,8 @@ function drawReview(){
       Object.keys(CLS).map(c=>row(t('cls.'+c),num(a,c),tag(c),num(b,c))),
       row(t('rev.rating'),h('span','acc light',a.rating?String(a.rating):'–'),'',h('span','acc',b.rating?String(b.rating):'–')),
       h('h4',null,t('rev.phases')),
-      [0,1,2].map(i=>row(t('phase.'+i),grade(a.phase[i]),'',grade(b.phase[i])))),
+      [0,1,2].map(i=>row(t('phase.'+i),grade(a.phase[i]),'',grade(b.phase[i]))),
+      ['tactics','strategy'].map(k=>row(t('skill.'+k),grade(a[k]),'',grade(b[k])))),
     h('p','muted',t('rev.note')),
     h('div','sticky',h('button',{class:'cta',onclick:()=>{g.ply=0;g.vari=[];tab='moves';go('game')}},t('rev.start'))));
   drawProgress();
@@ -532,6 +533,13 @@ function aboutScreen(){
       item('chess-library','C++ move generation by Disservin','MIT'),
       item('cburnett pieces','Classic piece set by Colin M.L. Burnett','BSD-3-Clause (one of its licenses)'),
       item('ChessAna pieces, coaches, sounds','Drawn and synthesised for this project','Apache-2.0'))));
+  legalList(main.querySelector('.page'));
+}
+async function legalList(page){
+  const list=h('div','list'),text=h('div','textbox multi selectable');text.hidden=true;page.append(list,text);
+  const j=await api({action:'legal'});if(!j.ok)return;
+  for(const file of j.files)list.append(h('button',{class:'item',onclick:async()=>{
+    const r=await api({action:'legal',file});if(!r.ok)return;text.textContent=r.text;text.hidden=false;text.scrollTop=0;text.scrollIntoView({behavior:'smooth'})}},h('b',null,file)));
 }
 
 const SCREENS={home:homeScreen,game:gameScreen,review:reviewScreen,openings:openingsScreen,saved:savedScreen,database:databaseScreen,download:downloadScreen,editor:editorScreen,practice:practiceScreen,settings:settingsScreen,about:aboutScreen};

@@ -1,4 +1,4 @@
-chessana
+/chessana
 tests/fakefish
 data/db/
 data/cache/
@@ -11,3 +11,12 @@ data/saved.lock
 node_modules/
 data/jobs/
 !tests/sample.pgn
+*.cache
+hasil_*.txt
+.claude/
+*.swp
+*.apk
+*.keystore
+*.jks
+# local helper scripts, calibration data and notes: never uploaded
+tools/

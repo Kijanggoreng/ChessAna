@@ -2,13 +2,13 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Kijanggoreng
 // Background downloader. Started by public/api.php (action dl_start) or by hand:
-//   php tools/download.php data/jobs/job.json
+//   php download.php data/jobs/job.json
 // It streams games from Lichess / Chess.com straight into the C++ importer, so no PGN file is ever stored.
 // This is the only part of ChessAna that talks to the internet, and only when you start a download.
 if (PHP_SAPI !== 'cli') exit;
 $jobFile = $argv[1] ?? exit(1);
 $job = json_decode(file_get_contents($jobFile), true) ?: exit(1);
-$C = require __DIR__.'/../config.php';
+$C = require __DIR__.'/config.php';
 $dir = dirname($jobFile);
 $P = $job['params'];
 $UA = 'ChessAna/1.0 (+https://github.com/Kijanggoreng/ChessAna)';
@@ -27,7 +27,7 @@ if (!empty($P['rated'])) $args[] = 'rated=1';
 if (!empty($P['eco']) && preg_match('/^[A-E][0-9]{0,2}$/', $P['eco'])) $args[] = 'eco='.$P['eco'];
 
 // every source becomes one shell command that prints PGN
-$cmds = [];
+$cmds = []; $probe = ''; // $probe: first URL, asked again for its HTTP status when nothing came back
 $curl = 'curl -sfL --max-time 7200 -A '.escapeshellarg($UA).' ';
 $name = $P['user'] ?? '';
 switch ($P['source'] ?? '') {
@@ -35,6 +35,7 @@ case 'lichess_month':
   if (!preg_match('/^(20[0-9]{2})-(0[1-9]|1[0-2])$/', $P['month'] ?? '')) finish($jobFile, $job, 'error', 'E_INPUT');
   $url = "https://database.lichess.org/standard/lichess_db_standard_rated_{$P['month']}.pgn.zst";
   $cap = max(10, min(100000, (int)($P['download_mb'] ?? 500))) * 1048576;
+  $probe = $url;
   $cmds[] = $curl.escapeshellarg($url)." | head -c $cap | zstd -dcq 2>/dev/null"; break;
 case 'lichess_user':
   if (!preg_match('/^[A-Za-z0-9_-]{2,30}$/', $name)) finish($jobFile, $job, 'error', 'E_INPUT');
@@ -43,7 +44,8 @@ case 'lichess_user':
   $map = ['daily' => 'correspondence']; $perf = array_map(fn($s) => $map[$s] ?? $s, $speeds);
   if ($perf) $q['perfType'] = implode(',', $perf);
   if (!empty($P['months'])) $q['since'] = (time() - (int)$P['months'] * 30 * 86400) * 1000;
-  $cmds[] = $curl.escapeshellarg("https://lichess.org/api/games/user/$name?".http_build_query($q)); break;
+  $probe = "https://lichess.org/api/games/user/$name?".http_build_query($q);
+  $cmds[] = $curl.escapeshellarg($probe); break;
 case 'chesscom_user':
   if (!preg_match('/^[A-Za-z0-9_-]{2,30}$/', $name)) finish($jobFile, $job, 'error', 'E_INPUT');
   $user = strtolower($name);
@@ -51,6 +53,7 @@ case 'chesscom_user':
   if (!is_array($list) || !isset($list['archives'])) finish($jobFile, $job, 'error', 'E_NOUSER');
   $months = array_reverse($list['archives']); // newest first
   if (!empty($P['months'])) $months = array_slice($months, 0, (int)$P['months']);
+  foreach ($months as $m) if (!$probe && preg_match('#^https://api\.chess\.com/pub/player/[a-z0-9_-]+/games/\d{4}/\d{2}$#', $m)) $probe = "$m/pgn";
   foreach ($months as $m) if (preg_match('#^https://api\.chess\.com/pub/player/[a-z0-9_-]+/games/\d{4}/\d{2}$#', $m)) $cmds[] = $curl.escapeshellarg("$m/pgn"); break;
 default: finish($jobFile, $job, 'error', 'E_INPUT');
 }
@@ -80,5 +83,7 @@ $job['result'] = $out; $job['bytes'] = $got;
 if (cancelled($dir)) finish($jobFile, $job, 'cancelled');
 if (!is_array($out) || empty($out['ok'])) finish($jobFile, $job, 'error', $out['error'] ?? 'E_CORE');
 $stop = $out['stopped'] ?? '';
-if (!$out['added'] && !$stop && !$got) finish($jobFile, $job, 'error', 'E_NETWORK');
+if (!$out['added'] && !$stop && !$got) { // curl -f hides the reason: ask once more for the HTTP status
+  $code = $probe && !getenv('CHESSANA_TEST_PGN') ? (int)shell_exec('curl -s -o /dev/null -w %{http_code} --max-time 20 -r 0-0 -A '.escapeshellarg($UA).' '.escapeshellarg($probe)) : 0;
+  finish($jobFile, $job, 'error', $code === 429 ? 'E_RATELIMIT' : ($code === 404 ? 'E_NOTFOUND' : 'E_NETWORK')); }
 finish($jobFile, $job, $stop === 'cancel' || cancelled($dir) ? 'cancelled' : 'done');

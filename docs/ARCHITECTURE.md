@@ -13,7 +13,7 @@
 | `stats` | none | games count and bytes on disk |
 
 ## Downloads
-`api.php` (`dl_start`) launches `tools/download.php` in the background. It runs `curl` (plus `zstd` for Lichess months) and pipes the PGN into `chessana import`, which writes `data/jobs/progress.json` and watches `data/jobs/cancel`. The UI polls `dl_status` once a second. `CHESSANA_TEST_PGN` replaces the network with a local file for tests.
+`api.php` (`dl_start`) launches `download.php` in the background. It runs `curl` (plus `zstd` for Lichess months) and pipes the PGN into `chessana import`, which writes `data/jobs/progress.json` and watches `data/jobs/cancel`. The UI polls `dl_status` once a second. `CHESSANA_TEST_PGN` replaces the network with a local file for tests.
 
 ## Front end
 | File | Job |

@@ -8,6 +8,7 @@
   <img alt="PHP" src="https://img.shields.io/badge/PHP-8-777bb4">
   <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599c">
   <img alt="10 languages" src="https://img.shields.io/badge/languages-10-e8c13c">
+  <a href="https://github.com/Kijanggoreng/ChessAna-Android"><img alt="Android 7+" src="https://img.shields.io/badge/Android-7%2B-3ddc84"></a>
   <img alt="Linux" src="https://img.shields.io/badge/platform-Linux%20%7C%20Termux-lightgrey">
 </p>
 
@@ -31,7 +32,7 @@ It is built with PHP, a C++17 core and **[Stockfish](https://stockfishchess.org)
 
 | | |
 |---|---|
-| **Game review** | accuracy, move labels from Brilliant to Blunder, per-phase grades, an estimated rating and an evaluation graph |
+| **Game review** | accuracy, move labels from Brilliant to Blunder, per-phase grades, a game rating and an evaluation graph |
 | **Learn from mistakes** | *Try again*, *Show best* and *Punishment* replay the better move and the refutation |
 | **Arrows that explain** | best move, opponent threats and your own attacks, each switchable |
 | **Opening explorer** | 3,800+ named openings and variations, plus win/draw/loss numbers and sample games from your own database |
@@ -55,6 +56,10 @@ bash run.sh          # then open http://localhost:8000
 ```
 
 More in [docs/INSTALL.md](docs/INSTALL.md). Then drop a `.pgn` file on the home screen, or open **Game Database → Download games**.
+
+## Android app
+
+An offline Android version (APK, Android 7+) lives in its own project: **[Kijanggoreng/ChessAna-Android](https://github.com/Kijanggoreng/ChessAna-Android)**. It runs this interface and core on the phone. Download it from its [Releases](https://github.com/Kijanggoreng/ChessAna-Android/releases) page.
 
 ## How the database works
 

@@ -5,6 +5,7 @@ chessana: engine/main.cpp engine/chess.hpp
 test: chessana
 	bash tests/core.sh ./chessana
 	node tests/i18n.js
+	node tests/accuracy.js
 
 clean:
 	rm -f chessana tests/fakefish
